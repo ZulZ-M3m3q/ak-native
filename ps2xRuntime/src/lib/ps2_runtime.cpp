@@ -2093,7 +2093,8 @@ uint32_t PS2Runtime::reserveAsyncCallbackStack(uint32_t size, uint32_t alignment
 
     uint32_t base = top - allocSize;
     base &= ~(normalizedAlignment - 1u);
-    if (base < m_asyncCallbackStackFloor || base >= top)
+    const uint32_t safeFloor = (m_asyncCallbackStackFloor > (PS2_RAM_SIZE - 0x100000u)) ? (PS2_RAM_SIZE - 0x100000u) : m_asyncCallbackStackFloor;
+    if (base < safeFloor || base >= top)
     {
         return 0u;
     }

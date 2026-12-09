@@ -1,0 +1,64 @@
+#include <stdexcept>
+#include "ps2_runtime_macros.h"
+#include "ps2_runtime.h"
+#include <ps2_recompiled_functions.h>
+#include <ps2_recompiled_stubs.h>
+
+#include "ps2_syscalls.h"
+#include "ps2_stubs.h"
+
+#ifdef PS2_FUNCTION_LOG_TRACKER
+#include "ps2_log.h"
+#endif
+
+// Function: sub_00203CF0
+// Address: 0x203cf0 - 0x203d20
+void sub_00203CF0_0x203cf0(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtime) {
+#ifdef PS2_FUNCTION_LOG_TRACKER
+    PS_LOG_ENTRY("sub_00203CF0_0x203cf0");
+#endif
+
+    ctx->pc = 0x203cf0u;
+
+    // 0x203cf0: 0x27bdfff0  addiu       $sp, $sp, -0x10
+    ctx->pc = 0x203cf0u;
+    SET_GPR_S32(ctx, 29, (int32_t)ADD32(GPR_U32(ctx, 29), 4294967280));
+    // 0x203cf4: 0x80702d  daddu       $t6, $a0, $zero
+    ctx->pc = 0x203cf4u;
+    SET_GPR_U64(ctx, 14, (uint64_t)GPR_U64(ctx, 4) + (uint64_t)GPR_U64(ctx, 0));
+    // 0x203cf8: 0xffbf0000  sd          $ra, 0x0($sp)
+    ctx->pc = 0x203cf8u;
+    WRITE64(ADD32(GPR_U32(ctx, 29), 0), GPR_U64(ctx, 31));
+    // 0x203cfc: 0x3c0f0034  lui         $t7, 0x34
+    ctx->pc = 0x203cfcu;
+    SET_GPR_S32(ctx, 15, (int32_t)((uint32_t)52 << 16));
+    // 0x203d00: 0xa0682d  daddu       $t5, $a1, $zero
+    ctx->pc = 0x203d00u;
+    SET_GPR_U64(ctx, 13, (uint64_t)GPR_U64(ctx, 5) + (uint64_t)GPR_U64(ctx, 0));
+    // 0x203d04: 0x8de44058  lw          $a0, 0x4058($t7)
+    ctx->pc = 0x203d04u;
+    SET_GPR_S32(ctx, 4, (int32_t)FAST_READ32(0x344058u));
+    // 0x203d08: 0xc0382d  daddu       $a3, $a2, $zero
+    ctx->pc = 0x203d08u;
+    SET_GPR_U64(ctx, 7, (uint64_t)GPR_U64(ctx, 6) + (uint64_t)GPR_U64(ctx, 0));
+    // 0x203d0c: 0xdfbf0000  ld          $ra, 0x0($sp)
+    ctx->pc = 0x203d0cu;
+    SET_GPR_U64(ctx, 31, READ64(ADD32(GPR_U32(ctx, 29), 0)));
+    // 0x203d10: 0x1c0282d  daddu       $a1, $t6, $zero
+    ctx->pc = 0x203d10u;
+    SET_GPR_U64(ctx, 5, (uint64_t)GPR_U64(ctx, 14) + (uint64_t)GPR_U64(ctx, 0));
+    // 0x203d14: 0x1a0302d  daddu       $a2, $t5, $zero
+    ctx->pc = 0x203d14u;
+    SET_GPR_U64(ctx, 6, (uint64_t)GPR_U64(ctx, 13) + (uint64_t)GPR_U64(ctx, 0));
+    // 0x203d18: 0x8080eb6  j           func_203AD8
+    ctx->pc = 0x203D18u;
+    ctx->pc = 0x203D1Cu;
+    ctx->in_delay_slot = true;
+    ctx->branch_pc = 0x203D18u;
+    // 0x203d1c: 0x27bd0010  addiu       $sp, $sp, 0x10 (Delay Slot)
+    SET_GPR_S32(ctx, 29, (int32_t)ADD32(GPR_U32(ctx, 29), 16));
+    ctx->in_delay_slot = false;
+    ctx->pc = 0x203AD8u;
+    sub_00203AD8_0x203ad8(rdram, ctx, runtime); return;
+    ctx->pc = 0x203D20u;
+}

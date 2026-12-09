@@ -590,7 +590,13 @@ if(PS2X_IS_VITA)
 endif()
 
 if(PS2X_IS_ANDROID)
-    target_sources(ps2EntryRunner PRIVATE src/lib/ps2_android_runtime.cpp)
+    file(GLOB RUNNER_RECOMP_SOURCES "${CMAKE_CURRENT_SOURCE_DIR}/src/runner/*.cpp")
+    target_sources(ps2EntryRunner PRIVATE
+        src/lib/ps2_android_runtime.cpp
+        ${RUNNER_RECOMP_SOURCES}
+    )
+    target_include_directories(ps2EntryRunner PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/src/runner")
+    set_source_files_properties("${CMAKE_CURRENT_SOURCE_DIR}/src/runner/register_functions.cpp" PROPERTIES SKIP_UNITY_BUILD_INCLUSION TRUE)
 endif()
 
 install(TARGETS ps2_runtime ps2EntryRunner

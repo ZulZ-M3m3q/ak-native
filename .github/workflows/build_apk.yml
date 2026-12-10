@@ -23,12 +23,15 @@ jobs:
         with:
           packages: 'platforms;android-34 build-tools;34.0.0 ndk;28.2.13676358 cmake;3.22.1'
 
+      - name: Apply Animal Kaiser fixes
+        run: python3 ak_patch.py
+
       - name: Build Release APK
         working-directory: android
         run: |
           gradle wrapper --gradle-version 8.9
           chmod +x gradlew
-          ./gradlew assembleRelease
+          ./gradlew assembleRelease -Pps2xBootElf=/storage/emulated/0/ak_files/main.elf
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4

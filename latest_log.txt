@@ -1,0 +1,45 @@
+  bash arg: -p
+  bash arg: com.ps2x.runner
+  bash arg: 1
+Events injected: 1
+## Network stats: elapsed time=25ms (0ms mobile, 0ms wifi, 25ms not connected)
+--------- beginning of main
+12-11 03:34:10.495 25462 28687 I ps2x    : Using default boot file
+12-11 03:34:10.672 25462 28687 I ps2x    : Loading segment: 0x100000 - 0x463790 (filesz: 0x27bdc8, memsz: 0x363790)
+12-11 03:34:10.702 25462 28687 I ps2x    : Registered code region: 100000 - 37bdc8ELF file loaded successfully. Entry point: 0x100134Starting execution at address 0x100134[SetupHeap] base=0x463790 alignedBase=0x463790 size=0xffffffff runtimeBase=0x463790 runtimeEnd=0x463790
+12-11 03:34:12.671 25462 28687 I ps2x    : [run:tick] tick=120 pc=0x163808 ra=0x163808 sp=0x1effe20 gp=0x381b70 dispfb1=0x1400 display1=0x1bf27f00000000 activeThreads=1 dma=0 gif=0 gsw=0 vif=0
+12-11 03:34:14.671 25462 28687 I ps2x    : [run:tick] tick=240 pc=0x162ed8 ra=0x1632c8 sp=0x1effdf0 gp=0x381b70 dispfb1=0x1400 display1=0x1bf27f00000000 activeThreads=1 dma=0 gif=0 gsw=0 vif=0
+12-11 03:34:15.636 25462 28687 I ps2x    : [IOP/RPC trace:unhandled] sid=0x0 rpc=0x4 pc=0x1db578 ra=0x1db578 send=0x446040/16 recv=0x1efff60/32 sendBytes=[00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00] loadedModules=[]
+12-11 03:34:15.638 25462 28687 I ps2x    : [SifInitRpc] Initialized[AK LOADFILE] rom0:UDNL args=atfile0:S147IOPRP loaded
+12-11 03:34:15.638 25462 28687 I ps2x    : [sceSifSetReg] reg=0x4 prev=0x20000 value=0x10000 pc=0x20a828 ra=0x1dc380
+12-11 03:34:15.638 25462 28687 I ps2x    : [sceSifSetReg] reg=0x4 prev=0x10000 value=0x20000 pc=0x20a828 ra=0x1dc38c
+12-11 03:34:15.638 25462 28687 I ps2x    : [sceSifSetReg] reg=0x80000002 prev=0x0 value=0x0 pc=0x20a828 ra=0x1dc39c
+12-11 03:34:15.638 25462 28687 I ps2x    : [sceSifSetReg] reg=0x80000000 prev=0x0 value=0x0 pc=0x20a828 ra=0x1dc3a8
+12-11 03:34:15.641 25462 28687 I ps2x    : [IOP/RPC trace:unhandled] sid=0x1470000 rpc=0x5 pc=0x1db434 ra=0x1db434 send=0x446040/16 recv=0x446040/16 sendBytes=[00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00] loadedModules=[]
+12-11 03:34:15.642 25462 28687 I ps2x    : [ps2xIOP] [IOP printf] == S147LINK (1/2)@34 
+12-11 03:34:15.642 25462 28687 I ps2x    : [ps2xIOP] [IOP printf] v2.07 ==
+12-11 03:34:15.642 25462 28687 I ps2x    : 
+12-11 03:34:15.643 25462 28687 I ps2x    : [ps2xIOP] [IOP] loaded IRX id=1 entry=0x10000 base=0x10000 start=0 args="2 1 34 "
+12-11 03:34:15.643 25462 28687 I ps2x    : [SIF module] load-emulated id=1 ref=1 path="atfile0:modules/system147/iolib/s147link.irx"
+12-11 03:34:15.644 25462 28687 I ps2x    : [ps2xIOP] [IOP] loaded IRX id=2 entry=0x2bb48 base=0x28700 start=0 exports=padman
+12-11 03:34:15.644 25462 28687 I ps2x    : [SIF module] load-emulated id=2 ref=1 path="atfile0:modules/sce/padman.irx"
+12-11 03:34:15.645 25462 28687 I ps2x    : [ps2xIOP] [IOP] loaded IRX id=3 entry=0x33700 base=0x33700 start=0 exports=nuFile
+12-11 03:34:15.645 25462 28687 I ps2x    : [SIF module] load-emulated id=3 ref=1 path="atfile0:modules/nulib/nuFile.irx"
+12-11 03:34:15.646 25462 28687 I ps2x    : [ps2xIOP] [IOP] loaded IRX id=4 entry=0x4fab0 base=0x4fa00 start=0 exports=libsd
+12-11 03:34:15.646 25462 28687 I ps2x    : [SIF module] load-emulated id=4 ref=1 path="atfile0:modules/sce/libsd.irx"
+12-11 03:34:15.647 25462 28687 I ps2x    : [ps2xIOP] [IOP] loaded IRX id=5 entry=0x55700 base=0x55700 start=0 exports=modhsyn
+12-11 03:34:15.647 25462 28687 I ps2x    : [SIF module] load-emulated id=5 ref=1 path="atfile0:modules/sce/modhsyn.irx"
+12-11 03:34:15.649 25462 28687 I ps2x    : [ps2xIOP] [IOP] loaded IRX id=6 entry=0x65d00 base=0x65d00 start=0 exports=modsein
+12-11 03:34:15.649 25462 28687 I ps2x    : [SIF module] load-emulated id=6 ref=1 path="atfile0:modules/sce/modsein.irx"
+12-11 03:34:15.650 25462 28687 I ps2x    : [ps2xIOP] [IOP] loaded IRX id=7 entry=0x68bc8 base=0x67c00 start=2
+12-11 03:34:15.650 25462 28687 I ps2x    : [SIF module] load-emulated id=7 ref=1 path="atfile0:modules/nulib/nuSound.irx"
+12-11 03:34:15.651 25462 28687 I ps2x    : [ps2xIOP] [IOP] loaded IRX id=8 entry=0x6d700 base=0x6d700 start=0
+12-11 03:34:15.651 25462 28687 I ps2x    : [SIF module] load-emulated id=8 ref=1 path="atfile0:modules/nulib/nuSndStr.irx"
+12-11 03:34:15.653 25462 28687 I ps2x    : PS2 GsSetCrt: interlaced=1, videoMode=2, frameMode=0
+12-11 03:34:15.675 25462 28687 I ps2x    : [sceGsSyncVCallback:set] new=0x1911f8 old=0x0 callerPc=0x100768 callerRa=0x100768 gp=0x381b70 sp=0x1efffa0
+12-11 03:34:15.675 25462 28687 I ps2x    : [IOP/RPC trace:unhandled] sid=0x0 rpc=0x1 pc=0x1e76e4 ra=0x1e76e4 send=0x448200/128 recv=0x448200/128 sendBytes=[00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00] loadedModules=[atfile0:modules/nulib/nusndstr.irx; atfile0:modules/nulib/nusound.irx; atfile0:modules/sce/modsein.irx; atfile0:modules/sce/modhsyn.irx; atfile0:modules/sce/libsd.irx; atfile0:modules/nulib/nufile.irx]
+12-11 03:34:16.770 25462 28687 I ps2x    : [run:tick] tick=360 pc=0x1911f8 ra=0x0 sp=0x1fffff0 gp=0x381b70 dispfb1=0x9518 display1=0x37f9ff0183227c activeThreads=4 dma=97 gif=32 gsw=0 vif=0
+12-11 03:34:19.633 25462 28687 I ps2x    : [run:tick] tick=480 pc=0x1c45b0 ra=0x1c4568 sp=0x1efff30 gp=0x381b70 dispfb1=0x9518 display1=0x37f9ff0183227c activeThreads=4 dma=215 gif=32 gsw=0 vif=0
+12-11 03:34:27.403 25462 28687 I ps2x    : [run:tick] tick=600 pc=0x1c45b0 ra=0x1c4568 sp=0x1efff30 gp=0x381b70 dispfb1=0x9518 display1=0x37f9ff0183227c activeThreads=4 dma=532 gif=32 gsw=0 vif=0
+12-11 03:34:36.390 25462 28687 I ps2x    : [run:tick] tick=720 pc=0x1c45b0 ra=0x1c4568 sp=0x1efff30 gp=0x381b70 dispfb1=0x9518 display1=0x37f9ff0183227c activeThreads=4 dma=736 gif=32 gsw=0 vif=0
+12-11 03:34:39.365 25462 28687 I ps2x    : [run:tick] tick=840 pc=0x1c45b0 ra=0x1c4568 sp=0x1efff30 gp=0x381b70 dispfb1=0x9518 display1=0x37f9ff0183227c activeThreads=4 dma=855 gif=32 gsw=0 vif=0

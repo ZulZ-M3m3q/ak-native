@@ -122,7 +122,282 @@ edit("ps2xIOP/src/emulator/iop_emulator.cpp",
             if (iequals(call.library, "thvpool") && call.ordinal >= 4u && call.ordinal <= 9u)
 """)
 
-# 4. allow reading the game files from shared storage
-edit("android/app/src/main/AndroidManifest.xml",
-     "    <application",
-     "    <uses-permission android:name=\"android.permission.MANAGE_EXTERNAL_STORAGE\" />\n\n    <application")
+# 9. IOP-to-EE binds must look successful, or nuFile never registers its file server
+F = "ps2xIOP/src/emulator/services/iop_rpc.cpp"
+edit(F, "        case 14: // InitRpc\n        case 15:\n", "        case 14: // InitRpc (15 is handled below)\n")
+edit(F, "        case 17: // sceSifRegisterRpc\n",
+     "        case 15: // sceSifBindRpc from the IOP: mark the client as bound\n"
+     "            if (cpu.gpr[4] != 0u)\n"
+     "                m_memory.write32(cpu.gpr[4] + 0x24u, 1u);\n"
+     "            setV0(0);\n"
+     "            return true;\n"
+     "        case 17: // sceSifRegisterRpc\n")
+
+# 10. in-app NAND picker, game files kept in app storage, one fixed test key so updates keep them
+GRADLE = "android/app/build.gradle"
+edit(GRADLE,
+     "def ps2xBootElf = project.findProperty('ps2xBootElf') ?: '/storage/emulated/0/Android/data/com.ps2x.runner/files/game.elf'",
+     "def ps2xBootElf = '/storage/emulated/0/Android/data/com.ps2x.runner/files/ak_files/main.elf'")
+edit(GRADLE,
+     "    buildTypes {\n",
+     "    signingConfigs {\n"
+     "        debug {\n"
+     "            storeFile file('ak.keystore')\n"
+     "            storePassword 'android'\n"
+     "            keyAlias 'androiddebugkey'\n"
+     "            keyPassword 'android'\n"
+     "        }\n"
+     "    }\n\n"
+     "    buildTypes {\n")
+
+import base64
+Path("android/app/ak.keystore").write_bytes(base64.b64decode(
+    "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"))
+
+MANIFEST = "android/app/src/main/AndroidManifest.xml"
+edit(MANIFEST, 'android:hasCode="false"', 'android:hasCode="true"')
+edit(MANIFEST, 'android:exported="true">', 'android:exported="false">')
+edit(MANIFEST,
+     """
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+""",
+     """        </activity>
+
+        <activity
+            android:name="com.ps2x.runner.PickActivity"
+            android:configChanges="orientation|screenSize|screenLayout|keyboard|keyboardHidden|navigation"
+            android:screenOrientation="landscape"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+""")
+
+java = Path("android/app/src/main/java/com/ps2x/runner/PickActivity.java")
+java.parent.mkdir(parents=True, exist_ok=True)
+java.write_text(r'''package com.ps2x.runner;
+
+import android.app.Activity;
+import android.app.NativeActivity;
+import android.content.Intent;
+import android.os.Bundle;
+import android.os.Handler;
+import android.view.View;
+import android.view.WindowManager;
+import android.widget.Button;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import java.io.*;
+import java.nio.ByteBuffer;
+import java.nio.ByteOrder;
+import java.util.*;
+import java.util.zip.ZipEntry;
+import java.util.zip.ZipInputStream;
+
+/** Lets the user pick the NAND dump, unpacks it into app storage, then starts the game. */
+public class PickActivity extends Activity {
+    private static final int PICK_DUMP = 1, PICK_ELF = 2, PAGE = 2048, RAW_PAGE = 2112;
+    private final Handler ui = new Handler();
+    private final Runnable autoStart = this::startGame;
+    private TextView status;
+    private Button dump, elf, start;
+    private File root, done;
+
+    @Override protected void onCreate(Bundle state) {
+        super.onCreate(state);
+        getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+        root = new File(getExternalFilesDir(null), "ak_files");
+        done = new File(root, ".done");
+        LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        box.setPadding(48, 48, 48, 48);
+        status = new TextView(this);
+        status.setTextSize(18);
+        box.addView(status);
+        dump = button(box, "Pick NAND dump (.ic31 or .zip)", v -> pick(PICK_DUMP));
+        elf = button(box, "Replace main.elf (optional)", v -> pick(PICK_ELF));
+        start = button(box, "Start game", v -> startGame());
+        setContentView(box);
+        refresh();
+        if (done.exists()) {
+            status.setText("Game files ready. Starting in 3 seconds...");
+            ui.postDelayed(autoStart, 3000);
+        } else {
+            status.setText("Pick your NAND dump. About 2 GB of free space is needed.");
+        }
+    }
+
+    private Button button(LinearLayout box, String text, View.OnClickListener click) {
+        Button b = new Button(this);
+        b.setText(text);
+        b.setOnClickListener(click);
+        box.addView(b);
+        return b;
+    }
+
+    private void refresh() {
+        dump.setEnabled(true);
+        elf.setEnabled(done.exists());
+        start.setEnabled(done.exists());
+    }
+
+    private void pick(int what) {
+        ui.removeCallbacks(autoStart);
+        Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
+        i.addCategory(Intent.CATEGORY_OPENABLE);
+        i.setType("*/*");
+        startActivityForResult(i, what);
+    }
+
+    private void startGame() {
+        ui.removeCallbacks(autoStart);
+        startActivity(new Intent(this, NativeActivity.class));
+        finish();
+    }
+
+    @Override protected void onDestroy() {
+        ui.removeCallbacks(autoStart);
+        super.onDestroy();
+    }
+
+    @Override protected void onActivityResult(int what, int result, Intent data) {
+        if (result != RESULT_OK || data == null) return;
+        dump.setEnabled(false);
+        elf.setEnabled(false);
+        start.setEnabled(false);
+        new Thread(() -> {
+            String message;
+            try (InputStream in = getContentResolver().openInputStream(data.getData())) {
+                if (what == PICK_ELF) {
+                    byte[] head = new byte[4];
+                    new DataInputStream(in).readFully(head);
+                    if (head[0] != 0x7f || head[1] != 'E') throw new IOException("That is not an ELF file");
+                    try (OutputStream out = new FileOutputStream(new File(root, "main.elf"))) {
+                        out.write(head);
+                        copy(in, out);
+                    }
+                    message = "main.elf replaced.";
+                } else {
+                    message = "Done: " + extract(new BufferedInputStream(in, 1 << 20)) + " files.";
+                }
+            } catch (Exception e) {
+                message = "Failed: " + e.getMessage();
+            }
+            show(message);
+            ui.post(this::refresh);
+        }).start();
+    }
+
+    private void show(String text) {
+        ui.post(() -> status.setText(text));
+    }
+
+    private static void copy(InputStream in, OutputStream out) throws IOException {
+        byte[] buf = new byte[1 << 16];
+        for (int n; (n = in.read(buf)) > 0; ) out.write(buf, 0, n);
+    }
+
+    private int extract(InputStream in) throws IOException {
+        in.mark(4);
+        boolean zip = in.read() == 'P' && in.read() == 'K';
+        in.reset();
+        if (zip) {
+            ZipInputStream z = new ZipInputStream(in);
+            ZipEntry e;
+            while ((e = z.getNextEntry()) != null && !e.getName().toLowerCase().endsWith(".ic31")) { }
+            if (e == null) throw new IOException("No .ic31 file inside the zip");
+            in = z;
+        }
+        done.delete();
+        if (!root.isDirectory() && !root.mkdirs()) throw new IOException("Cannot create game folder");
+        File flat = new File(root, "_data.bin");
+        List<Long> volumes = new ArrayList<>();
+        try {
+            // Drop the 64 spare bytes after every 2048-byte page.
+            byte[] page = new byte[RAW_PAGE];
+            long pos = 0;
+            try (OutputStream out = new BufferedOutputStream(new FileOutputStream(flat), 1 << 20)) {
+                DataInputStream data = new DataInputStream(in);
+                while (true) {
+                    int first = data.read(page);
+                    if (first < 0) break;
+                    data.readFully(page, first, RAW_PAGE - first);
+                    if (isVolume(page)) volumes.add(pos);
+                    out.write(page, 0, PAGE);
+                    pos += PAGE;
+                    if (pos % (32L << 20) == 0) show("Reading dump: " + (pos >> 20) + " MB");
+                }
+            }
+            if (!volumes.contains(0x3000000L)) throw new IOException("This is not the expected NAND dump");
+            show("Unpacking files...");
+            Set<Long> seen = new HashSet<>();
+            int[] count = {0};
+            try (RandomAccessFile f = new RandomAccessFile(flat, "r")) {
+                for (long v : volumes) {
+                    if (seen.contains(v)) continue;
+                    File dir = v == 0x3000000L ? root : new File(root, String.format("vol_%08x", v));
+                    walk(f, v, dir, seen, count);
+                }
+            }
+            if (!new File(root, "main.elf").isFile()) throw new IOException("main.elf not found in dump");
+            new FileOutputStream(done).close();
+            return count[0];
+        } finally {
+            flat.delete();
+        }
+    }
+
+    private static boolean isVolume(byte[] b) {
+        byte[] magic = {'S', '1', '4', '7', 'R', 'O', 'M', 0};
+        for (int i = 0; i < magic.length; i++) if (b[i] != magic[i]) return false;
+        return true;
+    }
+
+    private void walk(RandomAccessFile f, long at, File dir, Set<Long> seen, int[] count) throws IOException {
+        seen.add(at);
+        if (!dir.isDirectory() && !dir.mkdirs()) throw new IOException("Cannot create " + dir.getName());
+        byte[] head = new byte[32];
+        f.seek(at);
+        f.readFully(head);
+        int entries = ByteBuffer.wrap(head).order(ByteOrder.LITTLE_ENDIAN).getInt(16);
+        if (entries < 0 || entries > 100000) throw new IOException("Damaged directory");
+        byte[] table = new byte[32 * entries];
+        f.readFully(table);
+        ByteBuffer t = ByteBuffer.wrap(table).order(ByteOrder.LITTLE_ENDIAN);
+        for (int i = 0; i < entries; i++) {
+            int e = 32 * i, len = 0;
+            while (len < 20 && table[e + len] != 0) len++;
+            String name = new String(table, e, len, "ISO-8859-1");
+            if (name.isEmpty() || name.equals(".") || name.equals("..") || name.contains("/")) continue;
+            int kind = t.getInt(e + 20);
+            long size = t.getInt(e + 24) & 0xffffffffL;
+            long off = at + (t.getInt(e + 28) & 0xffffffffL) * PAGE;
+            if (kind == 'D') {
+                byte[] sub = new byte[8];
+                f.seek(off);
+                f.readFully(sub);
+                if (isVolume(sub) && !seen.contains(off)) walk(f, off, new File(dir, name), seen, count);
+            } else if (kind == 'F' && off + size <= f.length()) {
+                f.seek(off);
+                try (OutputStream out = new FileOutputStream(new File(dir, name))) {
+                    byte[] buf = new byte[1 << 16];
+                    for (long left = size; left > 0; ) {
+                        int n = (int) Math.min(left, buf.length);
+                        f.readFully(buf, 0, n);
+                        out.write(buf, 0, n);
+                        left -= n;
+                    }
+                }
+                if (++count[0] % 500 == 0) show("Unpacking files: " + count[0]);
+            }
+        }
+    }
+}
+''')
+print("added: in-app NAND picker")

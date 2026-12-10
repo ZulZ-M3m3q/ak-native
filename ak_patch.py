@@ -61,6 +61,11 @@ edit("ps2xRuntime/src/lib/Kernel/Syscalls/RPC.cpp",
             }
 """)
 
+# 6. StartThread returns the thread id on a real EE kernel; the I/O library requires it
+edit("ps2xRuntime/src/lib/Kernel/Syscalls/Thread.cpp",
+     "        const int result = ee.startThread(id, arg, *ctx, false);\n        setReturnS32(ctx, result);\n",
+     "        const int result = ee.startThread(id, arg, *ctx, false);\n        setReturnS32(ctx, result == KE_OK ? id : result);\n")
+
 # 4. allow reading the game files from shared storage
 edit("android/app/src/main/AndroidManifest.xml",
      "    <application",

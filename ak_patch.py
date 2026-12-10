@@ -66,6 +66,32 @@ edit("ps2xRuntime/src/lib/Kernel/Syscalls/Thread.cpp",
      "        const int result = ee.startThread(id, arg, *ctx, false);\n        setReturnS32(ctx, result);\n",
      "        const int result = ee.startThread(id, arg, *ctx, false);\n        setReturnS32(ctx, result == KE_OK ? id : result);\n")
 
+# 7. thvpool (variable-size memory pools) is missing from the IOP emulator; nuFile.irx needs it
+edit("ps2xIOP/src/emulator/iop_emulator.cpp",
+     "            if (iequals(call.library, \"heaplib\") && heaplib.dispatchImport(call.ordinal, cpu))\n",
+     """            if (iequals(call.library, "thvpool") && call.ordinal >= 4u && call.ordinal <= 9u)
+            {
+                const uint32_t a0 = cpu.gpr[4];
+                const uint32_t a1 = cpu.gpr[5];
+                uint32_t result = 0u;
+                if (call.ordinal == 4u) // CreateVpl
+                    result = memory.allocate(16u, 16u);
+                else if (call.ordinal == 5u) // DeleteVpl
+                    (void)memory.freeAllocation(a0);
+                else if (call.ordinal == 9u) // FreeVpl
+                    (void)memory.freeAllocation(a1);
+                else // AllocateVpl and its non-blocking forms
+                {
+                    result = memory.allocate(a1, 16u);
+                    if (result == 0u)
+                        result = static_cast<uint32_t>(-400);
+                }
+                cpu.gpr[2] = result;
+                return ImportDisposition::Handled;
+            }
+            if (iequals(call.library, "heaplib") && heaplib.dispatchImport(call.ordinal, cpu))
+""")
+
 # 4. allow reading the game files from shared storage
 edit("android/app/src/main/AndroidManifest.xml",
      "    <application",

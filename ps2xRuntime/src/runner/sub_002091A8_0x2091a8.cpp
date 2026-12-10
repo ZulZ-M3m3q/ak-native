@@ -18,6 +18,11 @@ void sub_002091A8_0x2091a8(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
     PS_LOG_ENTRY("sub_002091A8_0x2091a8");
 #endif
 
+    switch (ctx->pc) {
+        case 0x209220u: goto label_209220;
+        default: break;
+    }
+
     ctx->pc = 0x2091a8u;
 
     // 0x2091a8: 0x3c0fffff  lui         $t7, 0xFFFF
@@ -168,6 +173,11 @@ label_209218:
     SET_GPR_U64(ctx, 2, (uint64_t)GPR_U64(ctx, 14) + (uint64_t)GPR_U64(ctx, 0));
 label_20921c:
     // 0x20921c: 0x3e00008  jr          $ra
+label_209220:
+    if (ctx->pc == 0x209220u) {
+        ctx->pc = 0x209224u;
+        goto label_fallthrough_0x20921c;
+    }
     ctx->pc = 0x20921Cu;
     {
         const uint32_t jumpTarget = GPR_U32(ctx, 31);
@@ -180,6 +190,7 @@ label_20921c:
         return;
         #endif
     }
+label_fallthrough_0x20921c:
     ctx->pc = 0x209224u;
     // 0x209224: 0x0  nop
     ctx->pc = 0x209224u;

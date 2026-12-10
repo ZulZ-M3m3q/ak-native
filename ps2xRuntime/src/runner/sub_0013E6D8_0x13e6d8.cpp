@@ -59,6 +59,7 @@ void sub_0013E6D8_0x13e6d8(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x13ea00u: goto label_13ea00;
         case 0x13ea08u: goto label_13ea08;
         case 0x13ea10u: goto label_13ea10;
+        case 0x13ea20u: goto label_13ea20;
         case 0x13ea28u: goto label_13ea28;
         case 0x13ea38u: goto label_13ea38;
         default: break;

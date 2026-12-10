@@ -18,6 +18,11 @@ void sub_001BB260_0x1bb260(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
     PS_LOG_ENTRY("sub_001BB260_0x1bb260");
 #endif
 
+    switch (ctx->pc) {
+        case 0x1bb280u: goto label_1bb280;
+        default: break;
+    }
+
     ctx->pc = 0x1bb260u;
 
     // 0x1bb260: 0x27bdfff0  addiu       $sp, $sp, -0x10
@@ -51,6 +56,7 @@ void sub_001BB260_0x1bb260(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
     // 0x1bb27c: 0x0  nop
     ctx->pc = 0x1bb27cu;
     // NOP
+label_1bb280:
     // 0x1bb280: 0x8caf0004  lw          $t7, 0x4($a1)
     ctx->pc = 0x1bb280u;
     SET_GPR_S32(ctx, 15, (int32_t)READ32(ADD32(GPR_U32(ctx, 5), 4)));

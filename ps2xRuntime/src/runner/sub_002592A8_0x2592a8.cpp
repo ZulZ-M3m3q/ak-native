@@ -22,6 +22,7 @@ void sub_002592A8_0x2592a8(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x259340u: goto label_259340;
         case 0x259384u: goto label_259384;
         case 0x2593b4u: goto label_2593b4;
+        case 0x2593f0u: goto label_2593f0;
         case 0x259408u: goto label_259408;
         case 0x25942cu: goto label_25942c;
         case 0x259440u: goto label_259440;
@@ -42,6 +43,7 @@ void sub_002592A8_0x2592a8(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x25958cu: goto label_25958c;
         case 0x259598u: goto label_259598;
         case 0x2595a0u: goto label_2595a0;
+        case 0x259750u: goto label_259750;
         case 0x259780u: goto label_259780;
         case 0x259788u: goto label_259788;
         case 0x25979cu: goto label_25979c;
@@ -343,6 +345,7 @@ label_2593b4:
     // 0x2593ec: 0x0  nop
     ctx->pc = 0x2593ecu;
     // NOP
+label_2593f0:
     // 0x2593f0: 0x27bdffe0  addiu       $sp, $sp, -0x20
     ctx->pc = 0x2593f0u;
     SET_GPR_S32(ctx, 29, (int32_t)ADD32(GPR_U32(ctx, 29), 4294967264));
@@ -1307,6 +1310,7 @@ label_2595a0:
     // 0x25974c: 0x0  nop
     ctx->pc = 0x25974cu;
     // NOP
+label_259750:
     // 0x259750: 0x27bdffe0  addiu       $sp, $sp, -0x20
     ctx->pc = 0x259750u;
     SET_GPR_S32(ctx, 29, (int32_t)ADD32(GPR_U32(ctx, 29), 4294967264));

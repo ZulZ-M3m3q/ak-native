@@ -22,6 +22,7 @@ void sub_001BF568_0x1bf568(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x1bf588u: goto label_1bf588;
         case 0x1bf640u: goto label_1bf640;
         case 0x1bf678u: goto label_1bf678;
+        case 0x1bf688u: goto label_1bf688;
         case 0x1bf69cu: goto label_1bf69c;
         default: break;
     }
@@ -297,6 +298,7 @@ label_1bf678:
     // 0x1bf684: 0x0  nop
     ctx->pc = 0x1bf684u;
     // NOP
+label_1bf688:
     // 0x1bf688: 0x8c8b01b8  lw          $t3, 0x1B8($a0)
     ctx->pc = 0x1bf688u;
     SET_GPR_S32(ctx, 11, (int32_t)READ32(ADD32(GPR_U32(ctx, 4), 440)));

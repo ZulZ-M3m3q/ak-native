@@ -30,6 +30,7 @@ void sub_00194498_0x194498(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x194528u: goto label_194528;
         case 0x194538u: goto label_194538;
         case 0x194544u: goto label_194544;
+        case 0x194560u: goto label_194560;
         default: break;
     }
 

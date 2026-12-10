@@ -72,6 +72,7 @@ void sub_00134660_0x134660(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x1348c8u: goto label_1348c8;
         case 0x1348f0u: goto label_1348f0;
         case 0x1348f8u: goto label_1348f8;
+        case 0x134910u: goto label_134910;
         case 0x134918u: goto label_134918;
         case 0x134920u: goto label_134920;
         case 0x134930u: goto label_134930;

@@ -92,6 +92,36 @@ edit("ps2xIOP/src/emulator/iop_emulator.cpp",
             if (iequals(call.library, "heaplib") && heaplib.dispatchImport(call.ordinal, cpu))
 """)
 
+# 8. thfpool (fixed-size memory pools), also used by nuFile.irx
+edit("ps2xIOP/src/emulator/iop_emulator.cpp",
+     "            if (iequals(call.library, \"thvpool\") && call.ordinal >= 4u && call.ordinal <= 9u)\n",
+     """            if (iequals(call.library, "thfpool") && call.ordinal >= 4u && call.ordinal <= 9u)
+            {
+                const uint32_t a0 = cpu.gpr[4];
+                const uint32_t a1 = cpu.gpr[5];
+                uint32_t result = 0u;
+                if (call.ordinal == 4u) // CreateFpl(param): remember the block size
+                {
+                    result = memory.allocate(16u, 16u);
+                    if (result != 0u)
+                        memory.write32(result, memory.read32(a0 + 8u));
+                }
+                else if (call.ordinal == 5u) // DeleteFpl
+                    (void)memory.freeAllocation(a0);
+                else if (call.ordinal == 9u) // FreeFpl
+                    (void)memory.freeAllocation(a1);
+                else // AllocateFpl and its non-blocking forms
+                {
+                    result = memory.allocate(memory.read32(a0), 16u);
+                    if (result == 0u)
+                        result = static_cast<uint32_t>(-400);
+                }
+                cpu.gpr[2] = result;
+                return ImportDisposition::Handled;
+            }
+            if (iequals(call.library, "thvpool") && call.ordinal >= 4u && call.ordinal <= 9u)
+""")
+
 # 4. allow reading the game files from shared storage
 edit("android/app/src/main/AndroidManifest.xml",
      "    <application",

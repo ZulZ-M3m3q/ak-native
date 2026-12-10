@@ -28,6 +28,7 @@ void sub_0025CAF0_0x25caf0(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x25cbc0u: goto label_25cbc0;
         case 0x25cbc8u: goto label_25cbc8;
         case 0x25cbd4u: goto label_25cbd4;
+        case 0x25cc00u: goto label_25cc00;
         case 0x25cc24u: goto label_25cc24;
         case 0x25cc3cu: goto label_25cc3c;
         case 0x25cc58u: goto label_25cc58;
@@ -377,6 +378,7 @@ label_25cbf4:
     // 0x25cbfc: 0x0  nop
     ctx->pc = 0x25cbfcu;
     // NOP
+label_25cc00:
     // 0x25cc00: 0x27bdffe0  addiu       $sp, $sp, -0x20
     ctx->pc = 0x25cc00u;
     SET_GPR_S32(ctx, 29, (int32_t)ADD32(GPR_U32(ctx, 29), 4294967264));

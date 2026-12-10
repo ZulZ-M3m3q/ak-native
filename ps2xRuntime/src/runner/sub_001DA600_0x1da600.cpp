@@ -48,6 +48,7 @@ void sub_001DA600_0x1da600(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x1da7f4u: goto label_1da7f4;
         case 0x1da81cu: goto label_1da81c;
         case 0x1da830u: goto label_1da830;
+        case 0x1da858u: goto label_1da858;
         case 0x1da868u: goto label_1da868;
         case 0x1da874u: goto label_1da874;
         case 0x1da880u: goto label_1da880;

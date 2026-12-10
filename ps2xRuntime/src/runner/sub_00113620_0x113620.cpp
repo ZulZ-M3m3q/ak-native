@@ -43,6 +43,7 @@ void sub_00113620_0x113620(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x113944u: goto label_113944;
         case 0x113950u: goto label_113950;
         case 0x113980u: goto label_113980;
+        case 0x1139a0u: goto label_1139a0;
         case 0x1139e8u: goto label_1139e8;
         case 0x113ac4u: goto label_113ac4;
         case 0x113ad8u: goto label_113ad8;

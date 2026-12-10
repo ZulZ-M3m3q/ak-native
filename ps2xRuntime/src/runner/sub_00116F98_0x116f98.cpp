@@ -23,6 +23,7 @@ void sub_00116F98_0x116f98(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x117034u: goto label_117034;
         case 0x117064u: goto label_117064;
         case 0x117068u: goto label_117068;
+        case 0x117080u: goto label_117080;
         case 0x117084u: goto label_117084;
         default: break;
     }
@@ -280,6 +281,17 @@ label_11706c:
     ctx->pc = 0x117078u;
     SET_GPR_U64(ctx, 31, READ64(ADD32(GPR_U32(ctx, 29), 32)));
     // 0x11707c: 0x3e00008  jr          $ra
+label_117080:
+    if (ctx->pc == 0x117080u) {
+        ctx->pc = 0x117080u;
+        ctx->in_delay_slot = true;
+        ctx->branch_pc = 0x11707Cu;
+        // 0x117080: 0x27bd0030  addiu       $sp, $sp, 0x30 (Delay Slot)
+        SET_GPR_S32(ctx, 29, (int32_t)ADD32(GPR_U32(ctx, 29), 48));
+        ctx->in_delay_slot = false;
+        ctx->pc = 0x117084u;
+        goto label_117084;
+    }
     ctx->pc = 0x11707Cu;
     {
         const uint32_t jumpTarget = GPR_U32(ctx, 31);

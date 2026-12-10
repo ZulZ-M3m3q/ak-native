@@ -86,6 +86,7 @@ void sub_0012C800_0x12c800(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x12cd44u: goto label_12cd44;
         case 0x12cd54u: goto label_12cd54;
         case 0x12cd64u: goto label_12cd64;
+        case 0x12cd78u: goto label_12cd78;
         case 0x12cd80u: goto label_12cd80;
         case 0x12cd90u: goto label_12cd90;
         case 0x12cd98u: goto label_12cd98;
@@ -97,6 +98,7 @@ void sub_0012C800_0x12c800(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x12ce20u: goto label_12ce20;
         case 0x12ce30u: goto label_12ce30;
         case 0x12ce3cu: goto label_12ce3c;
+        case 0x12ce48u: goto label_12ce48;
         case 0x12ce84u: goto label_12ce84;
         case 0x12cea0u: goto label_12cea0;
         default: break;

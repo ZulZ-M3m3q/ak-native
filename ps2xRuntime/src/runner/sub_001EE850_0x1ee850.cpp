@@ -25,6 +25,7 @@ void sub_001EE850_0x1ee850(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x1ee930u: goto label_1ee930;
         case 0x1ee978u: goto label_1ee978;
         case 0x1ee9b0u: goto label_1ee9b0;
+        case 0x1ee9d0u: goto label_1ee9d0;
         default: break;
     }
 
@@ -489,6 +490,7 @@ label_1ee9b0:
     // 0x1ee9cc: 0x0  nop
     ctx->pc = 0x1ee9ccu;
     // NOP
+label_1ee9d0:
     // 0x1ee9d0: 0x52e00  sll         $a1, $a1, 24
     ctx->pc = 0x1ee9d0u;
     SET_GPR_S32(ctx, 5, (int32_t)SLL32(GPR_U32(ctx, 5), 24));

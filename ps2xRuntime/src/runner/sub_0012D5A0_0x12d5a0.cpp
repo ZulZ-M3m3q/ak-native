@@ -50,6 +50,7 @@ void sub_0012D5A0_0x12d5a0(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x12d7acu: goto label_12d7ac;
         case 0x12d7bcu: goto label_12d7bc;
         case 0x12d7c4u: goto label_12d7c4;
+        case 0x12d7d0u: goto label_12d7d0;
         case 0x12d7d8u: goto label_12d7d8;
         default: break;
     }

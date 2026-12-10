@@ -24,6 +24,7 @@ void sub_0024DC50_0x24dc50(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x24dc94u: goto label_24dc94;
         case 0x24dca4u: goto label_24dca4;
         case 0x24dcbcu: goto label_24dcbc;
+        case 0x24dcc8u: goto label_24dcc8;
         case 0x24dcf8u: goto label_24dcf8;
         case 0x24dd08u: goto label_24dd08;
         default: break;
@@ -181,6 +182,7 @@ label_24dcbc:
     // 0x24dcc4: 0x0  nop
     ctx->pc = 0x24dcc4u;
     // NOP
+label_24dcc8:
     // 0x24dcc8: 0x27bdffe0  addiu       $sp, $sp, -0x20
     ctx->pc = 0x24dcc8u;
     SET_GPR_S32(ctx, 29, (int32_t)ADD32(GPR_U32(ctx, 29), 4294967264));

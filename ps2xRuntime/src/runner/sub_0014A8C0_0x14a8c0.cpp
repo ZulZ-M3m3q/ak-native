@@ -99,6 +99,7 @@ void sub_0014A8C0_0x14a8c0(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x14b05cu: goto label_14b05c;
         case 0x14b0a0u: goto label_14b0a0;
         case 0x14b0c8u: goto label_14b0c8;
+        case 0x14b110u: goto label_14b110;
         case 0x14b120u: goto label_14b120;
         case 0x14b130u: goto label_14b130;
         case 0x14b140u: goto label_14b140;

@@ -19,6 +19,7 @@ void sub_001241F0_0x1241f0(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
 #endif
 
     switch (ctx->pc) {
+        case 0x124250u: goto label_124250;
         case 0x124294u: goto label_124294;
         case 0x1242a0u: goto label_1242a0;
         case 0x1242a8u: goto label_1242a8;
@@ -131,6 +132,7 @@ label_124244:
     // 0x12424c: 0x0  nop
     ctx->pc = 0x12424cu;
     // NOP
+label_124250:
     // 0x124250: 0x3c0f0038  lui         $t7, 0x38
     ctx->pc = 0x124250u;
     SET_GPR_S32(ctx, 15, (int32_t)((uint32_t)56 << 16));

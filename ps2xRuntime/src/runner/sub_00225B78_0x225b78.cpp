@@ -18,6 +18,11 @@ void sub_00225B78_0x225b78(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
     PS_LOG_ENTRY("sub_00225B78_0x225b78");
 #endif
 
+    switch (ctx->pc) {
+        case 0x225b88u: goto label_225b88;
+        default: break;
+    }
+
     ctx->pc = 0x225b78u;
 
     // 0x225b78: 0x90af0000  lbu         $t7, 0x0($a1)
@@ -46,6 +51,7 @@ void sub_00225B78_0x225b78(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
     // 0x225b84: 0x0  nop
     ctx->pc = 0x225b84u;
     // NOP
+label_225b88:
     // 0x225b88: 0x248e0040  addiu       $t6, $a0, 0x40
     ctx->pc = 0x225b88u;
     SET_GPR_S32(ctx, 14, (int32_t)ADD32(GPR_U32(ctx, 4), 64));

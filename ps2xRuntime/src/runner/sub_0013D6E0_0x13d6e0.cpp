@@ -62,6 +62,7 @@ void sub_0013D6E0_0x13d6e0(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x13dac4u: goto label_13dac4;
         case 0x13daccu: goto label_13dacc;
         case 0x13daf0u: goto label_13daf0;
+        case 0x13db18u: goto label_13db18;
         case 0x13db20u: goto label_13db20;
         case 0x13db28u: goto label_13db28;
         case 0x13db38u: goto label_13db38;

@@ -26,8 +26,10 @@ void sub_0010E010_0x10e010(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x10e098u: goto label_10e098;
         case 0x10e0a8u: goto label_10e0a8;
         case 0x10e0d0u: goto label_10e0d0;
+        case 0x10e100u: goto label_10e100;
         case 0x10e13cu: goto label_10e13c;
         case 0x10e154u: goto label_10e154;
+        case 0x10e160u: goto label_10e160;
         case 0x10e174u: goto label_10e174;
         case 0x10e1a4u: goto label_10e1a4;
         case 0x10e1acu: goto label_10e1ac;
@@ -336,6 +338,7 @@ label_10e0e8:
     // 0x10e0fc: 0x0  nop
     ctx->pc = 0x10e0fcu;
     // NOP
+label_10e100:
     // 0x10e100: 0x240f010c  addiu       $t7, $zero, 0x10C
     ctx->pc = 0x10e100u;
     SET_GPR_S32(ctx, 15, (int32_t)ADD32(GPR_U32(ctx, 0), 268));
@@ -457,6 +460,7 @@ label_10e154:
     // 0x10e15c: 0x0  nop
     ctx->pc = 0x10e15cu;
     // NOP
+label_10e160:
     // 0x10e160: 0x14a00012  bnez        $a1, . + 4 + (0x12 << 2)
     ctx->pc = 0x10E160u;
     {

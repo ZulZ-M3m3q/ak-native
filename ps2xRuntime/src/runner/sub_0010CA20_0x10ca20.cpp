@@ -38,6 +38,7 @@ void sub_0010CA20_0x10ca20(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x10ccb8u: goto label_10ccb8;
         case 0x10ccd0u: goto label_10ccd0;
         case 0x10ccdcu: goto label_10ccdc;
+        case 0x10ccf0u: goto label_10ccf0;
         case 0x10cd14u: goto label_10cd14;
         default: break;
     }

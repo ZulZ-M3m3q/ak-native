@@ -18,6 +18,11 @@ void sub_00124060_0x124060(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
     PS_LOG_ENTRY("sub_00124060_0x124060");
 #endif
 
+    switch (ctx->pc) {
+        case 0x124088u: goto label_124088;
+        default: break;
+    }
+
     ctx->pc = 0x124060u;
 
     // 0x124060: 0x8ced0000  lw          $t5, 0x0($a3)
@@ -75,6 +80,7 @@ label_12407c:
     // 0x124084: 0x0  nop
     ctx->pc = 0x124084u;
     // NOP
+label_124088:
     // 0x124088: 0x8cec0000  lw          $t4, 0x0($a3)
     ctx->pc = 0x124088u;
     SET_GPR_S32(ctx, 12, (int32_t)READ32(ADD32(GPR_U32(ctx, 7), 0)));

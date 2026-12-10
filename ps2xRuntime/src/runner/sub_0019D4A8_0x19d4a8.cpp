@@ -19,7 +19,10 @@ void sub_0019D4A8_0x19d4a8(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
 #endif
 
     switch (ctx->pc) {
+        case 0x19d4b8u: goto label_19d4b8;
         case 0x19d4f0u: goto label_19d4f0;
+        case 0x19d530u: goto label_19d530;
+        case 0x19d570u: goto label_19d570;
         default: break;
     }
 
@@ -51,6 +54,7 @@ void sub_0019D4A8_0x19d4a8(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
     // 0x19d4b4: 0x0  nop
     ctx->pc = 0x19d4b4u;
     // NOP
+label_19d4b8:
     // 0x19d4b8: 0x57880  sll         $t7, $a1, 2
     ctx->pc = 0x19d4b8u;
     SET_GPR_S32(ctx, 15, (int32_t)SLL32(GPR_U32(ctx, 5), 2));
@@ -180,6 +184,7 @@ label_19d524:
     // 0x19d52c: 0x0  nop
     ctx->pc = 0x19d52cu;
     // NOP
+label_19d530:
     // 0x19d530: 0x2caf0004  sltiu       $t7, $a1, 0x4
     ctx->pc = 0x19d530u;
     SET_GPR_U64(ctx, 15, ((uint64_t)GPR_U64(ctx, 5) < (uint64_t)(int64_t)(int32_t)4) ? 1 : 0);
@@ -247,6 +252,7 @@ label_19d564:
     // 0x19d56c: 0x0  nop
     ctx->pc = 0x19d56cu;
     // NOP
+label_19d570:
     // 0x19d570: 0x578c0  sll         $t7, $a1, 3
     ctx->pc = 0x19d570u;
     SET_GPR_S32(ctx, 15, (int32_t)SLL32(GPR_U32(ctx, 5), 3));

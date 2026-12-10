@@ -20,6 +20,7 @@ void sub_00260E60_0x260e60(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
 
     switch (ctx->pc) {
         case 0x260e84u: goto label_260e84;
+        case 0x260e90u: goto label_260e90;
         case 0x260ee8u: goto label_260ee8;
         case 0x260f04u: goto label_260f04;
         default: break;
@@ -100,6 +101,7 @@ label_260e84:
     // 0x260e8c: 0x0  nop
     ctx->pc = 0x260e8cu;
     // NOP
+label_260e90:
     // 0x260e90: 0x57827  nor         $t7, $zero, $a1
     ctx->pc = 0x260e90u;
     SET_GPR_U64(ctx, 15, ~(GPR_U64(ctx, 0) | GPR_U64(ctx, 5)));

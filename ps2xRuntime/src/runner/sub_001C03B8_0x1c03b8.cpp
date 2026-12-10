@@ -18,6 +18,11 @@ void sub_001C03B8_0x1c03b8(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
     PS_LOG_ENTRY("sub_001C03B8_0x1c03b8");
 #endif
 
+    switch (ctx->pc) {
+        case 0x1c03e8u: goto label_1c03e8;
+        default: break;
+    }
+
     ctx->pc = 0x1c03b8u;
 
     // 0x1c03b8: 0x3c0f0003  lui         $t7, 0x3
@@ -70,6 +75,7 @@ void sub_001C03B8_0x1c03b8(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
     // 0x1c03e4: 0x0  nop
     ctx->pc = 0x1c03e4u;
     // NOP
+label_1c03e8:
     // 0x1c03e8: 0x3c0e1000  lui         $t6, 0x1000
     ctx->pc = 0x1c03e8u;
     SET_GPR_S32(ctx, 14, (int32_t)((uint32_t)4096 << 16));

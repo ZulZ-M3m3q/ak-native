@@ -73,6 +73,7 @@ void sub_001F83D0_0x1f83d0(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x1f8728u: goto label_1f8728;
         case 0x1f8730u: goto label_1f8730;
         case 0x1f8738u: goto label_1f8738;
+        case 0x1f8748u: goto label_1f8748;
         case 0x1f8774u: goto label_1f8774;
         case 0x1f8778u: goto label_1f8778;
         case 0x1f8790u: goto label_1f8790;

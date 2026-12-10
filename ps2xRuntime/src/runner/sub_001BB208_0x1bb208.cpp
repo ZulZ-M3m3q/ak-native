@@ -19,6 +19,7 @@ void sub_001BB208_0x1bb208(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
 #endif
 
     switch (ctx->pc) {
+        case 0x1bb228u: goto label_1bb228;
         case 0x1bb254u: goto label_1bb254;
         default: break;
     }
@@ -56,6 +57,7 @@ void sub_001BB208_0x1bb208(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
     // 0x1bb224: 0x0  nop
     ctx->pc = 0x1bb224u;
     // NOP
+label_1bb228:
     // 0x1bb228: 0x94af0016  lhu         $t7, 0x16($a1)
     ctx->pc = 0x1bb228u;
     SET_GPR_ZE32(ctx, 15, (uint16_t)READ16(ADD32(GPR_U32(ctx, 5), 22)));

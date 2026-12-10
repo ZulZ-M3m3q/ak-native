@@ -24,6 +24,7 @@ void sub_001677E8_0x1677e8(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x167834u: goto label_167834;
         case 0x167840u: goto label_167840;
         case 0x167870u: goto label_167870;
+        case 0x1678c0u: goto label_1678c0;
         case 0x1678d8u: goto label_1678d8;
         case 0x1678fcu: goto label_1678fc;
         case 0x167908u: goto label_167908;
@@ -323,6 +324,7 @@ label_167870:
     // 0x1678bc: 0x0  nop
     ctx->pc = 0x1678bcu;
     // NOP
+label_1678c0:
     // 0x1678c0: 0x3c0f003f  lui         $t7, 0x3F
     ctx->pc = 0x1678c0u;
     SET_GPR_S32(ctx, 15, (int32_t)((uint32_t)63 << 16));

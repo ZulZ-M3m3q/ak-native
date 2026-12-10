@@ -32,6 +32,7 @@ void sub_0011F038_0x11f038(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x11f184u: goto label_11f184;
         case 0x11f1b8u: goto label_11f1b8;
         case 0x11f1c0u: goto label_11f1c0;
+        case 0x11f1d8u: goto label_11f1d8;
         case 0x11f1e8u: goto label_11f1e8;
         case 0x11f214u: goto label_11f214;
         case 0x11f230u: goto label_11f230;

@@ -35,6 +35,7 @@ void sub_001153A8_0x1153a8(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x1155ccu: goto label_1155cc;
         case 0x1155d0u: goto label_1155d0;
         case 0x1155dcu: goto label_1155dc;
+        case 0x1155e8u: goto label_1155e8;
         case 0x1155ecu: goto label_1155ec;
         case 0x1155f4u: goto label_1155f4;
         case 0x115618u: goto label_115618;

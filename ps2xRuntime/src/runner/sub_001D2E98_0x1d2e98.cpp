@@ -531,6 +531,7 @@ void sub_001D2E98_0x1d2e98(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtim
         case 0x1d6dbcu: goto label_1d6dbc;
         case 0x1d6dd4u: goto label_1d6dd4;
         case 0x1d6de8u: goto label_1d6de8;
+        case 0x1d6e08u: goto label_1d6e08;
         case 0x1d6e34u: goto label_1d6e34;
         case 0x1d6e88u: goto label_1d6e88;
         case 0x1d6ed4u: goto label_1d6ed4;

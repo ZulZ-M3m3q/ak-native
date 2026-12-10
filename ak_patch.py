@@ -35,7 +35,31 @@ edit(system,
 # 3. System 147 services (0x014700xx) are not emulated: let the game bind to them
 edit("ps2xRuntime/src/lib/Kernel/Syscalls/RPC.cpp",
      "if (!serverPtr && PS2IopTransport::canBindRpc(runtime, rpcId))",
-     "if (!serverPtr && ((rpcId & 0xFFFFFF00u) == 0x01470000u || PS2IopTransport::canBindRpc(runtime, rpcId)))")
+     "if (!serverPtr && ((rpcId & 0xFFFFFF00u) == 0x01470000u || rpcId == 0x80000006u || PS2IopTransport::canBindRpc(runtime, rpcId)))")
+
+# 5. LOADFILE service: the game loads IOP modules through it with its own code
+edit("ps2xRuntime/src/lib/Kernel/Syscalls/RPC.cpp",
+     "            iopResult = PS2IopTransport::handleRpc(runtime, rdram, ctx, request);\n",
+     """            if (sid == 0x80000006u && rpcNum == 0u && sendSize >= 0x104u && receiveSize >= 4u)
+            {
+                // packet: s32 arg_len, s32 modres, char path[252], char args[252]
+                const std::string path = readGuestCStringBounded(rdram, sendBuf + 8u, 252u);
+                const std::string args = readGuestCStringBounded(rdram, sendBuf + 260u, 252u);
+                const auto loaded = runtime->loadIopModule(path, nullptr, 0u);
+                const bool ok = loaded.handled && loaded.moduleId > 0;
+                // A failed load is reported as success so that startup continues; the log shows it.
+                const int32_t reply[2] = {ok ? loaded.moduleId : 1, 0};
+                std::memcpy(getMemPtr(rdram, receiveBuffer), reply, receiveSize >= 8u ? 8u : 4u);
+                RUNTIME_LOG("[AK LOADFILE] " << path << " args=" << args << (ok ? " loaded" : " FAILED") << std::endl);
+                iopResult.handled = true;
+                iopResult.resultAddress = receiveBuffer;
+                iopResult.signalNowaitCompletion = true;
+            }
+            else
+            {
+                iopResult = PS2IopTransport::handleRpc(runtime, rdram, ctx, request);
+            }
+""")
 
 # 4. allow reading the game files from shared storage
 edit("android/app/src/main/AndroidManifest.xml",

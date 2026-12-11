@@ -30,7 +30,7 @@ edit(system,
      "if (stack != 0u && stack != 0xFFFFFFFFu && stackSize != 0u && stackSize < PS2_RAM_SIZE)")
 edit(system,
      "kDefaultGuestHeapEnd = 0x01F00000u;\n        uint32_t heapLimit",
-     "kDefaultGuestHeapEnd = 0x01E00000u;\n        uint32_t heapLimit")
+     "kDefaultGuestHeapEnd = 0x03E00000u;\n        uint32_t heapLimit")
 
 # 3. System 147 services (0x014700xx) are not emulated: let the game bind to them
 edit("ps2xRuntime/src/lib/Kernel/Syscalls/RPC.cpp",
@@ -401,3 +401,22 @@ public class PickActivity extends Activity {
 }
 ''')
 print("added: in-app NAND picker")
+
+# 11. System 147 has 64 MB of EE RAM, twice a PS2: the game asks for a 52 MB heap at startup
+R = "ps2xRuntime/"
+edit(R + "include/runtime/ps2_memory.h",
+     "PS2_RAM_SIZE = 32u * 1024u * 1024u; // 32MB",
+     "PS2_RAM_SIZE = 64u * 1024u * 1024u; // 64MB (System 147)")
+edit(R + "include/ps2_runtime.h",
+     "m_asyncCallbackStackFloor = 0x01F00000u;",
+     "m_asyncCallbackStackFloor = 0x03F00000u;")
+edit(R + "src/lib/ps2_runtime.cpp",
+     "kGuestHeapHardLimit = 0x01F00000u;",
+     "kGuestHeapHardLimit = 0x03F00000u;")
+edit(R + "src/lib/Kernel/Syscalls/System.cpp",
+     "kDefaultGuestHeapEnd = 0x01F00000u;\n\n        const uint32_t ret",
+     "kDefaultGuestHeapEnd = 0x03E00000u;\n\n        const uint32_t ret")
+STATE = R + "src/lib/Kernel/Syscalls/Helpers/State.h"
+for name, low in (("kRpcPacketPoolBase", "00"), ("kRpcServerPoolBase", "10"),
+                  ("kTlsPoolBase", "20"), ("kBootModePoolBase", "30")):
+    edit(STATE, "%s = 0x01F%s000;" % (name, low), "%s = 0x03F%s000;" % (name, low))

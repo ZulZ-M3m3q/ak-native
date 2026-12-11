@@ -1,0 +1,22 @@
+=== CRASH ===
+=== SYSTEM ===
+12-11 17:53:01.046  1600  3224 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.ps2x.runner/android.app.NativeActivity} from uid 2000
+12-11 17:53:01.050  1600  3224 I ActivityTaskManager: needHookReparentToDefaultDisplay: sourceRecord = null,r = ActivityRecord{fbc7d37 u0 com.ps2x.runner/android.app.NativeActivity} t-1}, tda = null
+12-11 17:53:01.079  1600  1699 I ActivityManager: Start proc 13900:com.ps2x.runner/u0a433 for next-top-activity {com.ps2x.runner/android.app.NativeActivity}
+12-11 17:53:01.118  1600  3224 I TranSourceConnectManagerImpl: hookDisplayResumedActivityChanged displayId: 0 packageName: com.ps2x.runner
+12-11 17:53:01.119  1600  2199 I TranOptimizeRAImpl: Applaunch from com.termux to com.ps2x.runner
+12-11 17:53:01.120  1600  2200 I ActivityManager: Applaunch from com.termux to com.ps2x.runner
+12-11 17:53:01.148  1600  1627 I WindowManager:   isAnimating=false  okToAnimate=true  win=Window{7f9423c u0 Splash Screen com.ps2x.runner}
+12-11 17:53:01.282  1600  3223 I TranThermalBacklightCtrl: cur package [com.ps2x.runner] is in TemperatureControlWhitelist
+12-11 17:53:01.293  1600  3223 W WindowManager: Changing focus from null to Window{631cd15 u0 com.ps2x.runner/android.app.NativeActivity} displayId=0 Callers=com.android.server.wm.RootWindowContainer.updateFocusedWindowLocked:524 com.android.server.wm.WindowManagerService.updateFocusedWindowLocked:6384 com.android.server.wm.WindowManagerService.relayoutWindow:2641 com.android.server.wm.Session.relayout:267 
+12-11 17:53:01.294  1600  3223 I WindowManager: Relayout Window{631cd15 u0 com.ps2x.runner/android.app.NativeActivity}: oldVis=4 newVis=0 focusMayChange = true requestedWidth = 2352 requestedHeight = 1080 outFrames = ClientWindowFrames{frame=[108,0][2460,1080] display=[108,0][2460,1080] parentFrame=[0,0][0,0] parentClippedByDisplayCutout=false} outSurfaceControl = Surface(name=com.ps2x.runner/android.app.NativeActivity)/@0x14f89cd
+12-11 17:53:01.335  1600  2148 I input_debug: package: com.ps2x.runner isPassWordInput: false inputType: 0 mMethodMap: false isKeyguardShowing: false enable: 0 isSplitScreen: false
+12-11 17:53:01.523  1600  3223 W WindowManager: Changing focus from Window{631cd15 u0 com.ps2x.runner/android.app.NativeActivity} to Window{bf3533d u0 com.termux/com.termux.app.TermuxActivity} displayId=0 Callers=com.android.server.wm.RootWindowContainer.updateFocusedWindowLocked:524 com.android.server.wm.WindowManagerService.updateFocusedWindowLocked:6384 com.android.server.wm.ActivityTaskManagerService.setResumedActivityUncheckLocked:5122 com.android.server.wm.TaskFragment.onActivityStateChanged:922 
+12-11 17:53:01.527  1600  2200 I ActivityManager: Applaunch from com.ps2x.runner to com.termux
+12-11 17:53:01.528  1600  2199 I TranOptimizeRAImpl: Applaunch from com.ps2x.runner to com.termux
+12-11 17:53:01.713  1600  2308 I WindowManager:   onAnimationFinished on win=Window{631cd15 u0 com.ps2x.runner/android.app.NativeActivity}
+=== GAME ===
+--------- beginning of main
+12-11 17:53:01.231 13900 15879 I ps2x    : Using default boot file
+12-11 17:53:01.485 13900 15879 I ps2x    : Failed to open ELF file: /storage/emulated/0/ak_files/main.elf
+12-11 17:53:01.485 13900 15879 I ps2x    : Failed to load ELF file: /storage/emulated/0/ak_files/main.elf

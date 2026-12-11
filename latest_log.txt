@@ -1,22 +1,188 @@
-=== CRASH ===
-=== SYSTEM ===
-12-11 17:53:01.046  1600  3224 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.ps2x.runner/android.app.NativeActivity} from uid 2000
-12-11 17:53:01.050  1600  3224 I ActivityTaskManager: needHookReparentToDefaultDisplay: sourceRecord = null,r = ActivityRecord{fbc7d37 u0 com.ps2x.runner/android.app.NativeActivity} t-1}, tda = null
-12-11 17:53:01.079  1600  1699 I ActivityManager: Start proc 13900:com.ps2x.runner/u0a433 for next-top-activity {com.ps2x.runner/android.app.NativeActivity}
-12-11 17:53:01.118  1600  3224 I TranSourceConnectManagerImpl: hookDisplayResumedActivityChanged displayId: 0 packageName: com.ps2x.runner
-12-11 17:53:01.119  1600  2199 I TranOptimizeRAImpl: Applaunch from com.termux to com.ps2x.runner
-12-11 17:53:01.120  1600  2200 I ActivityManager: Applaunch from com.termux to com.ps2x.runner
-12-11 17:53:01.148  1600  1627 I WindowManager:   isAnimating=false  okToAnimate=true  win=Window{7f9423c u0 Splash Screen com.ps2x.runner}
-12-11 17:53:01.282  1600  3223 I TranThermalBacklightCtrl: cur package [com.ps2x.runner] is in TemperatureControlWhitelist
-12-11 17:53:01.293  1600  3223 W WindowManager: Changing focus from null to Window{631cd15 u0 com.ps2x.runner/android.app.NativeActivity} displayId=0 Callers=com.android.server.wm.RootWindowContainer.updateFocusedWindowLocked:524 com.android.server.wm.WindowManagerService.updateFocusedWindowLocked:6384 com.android.server.wm.WindowManagerService.relayoutWindow:2641 com.android.server.wm.Session.relayout:267 
-12-11 17:53:01.294  1600  3223 I WindowManager: Relayout Window{631cd15 u0 com.ps2x.runner/android.app.NativeActivity}: oldVis=4 newVis=0 focusMayChange = true requestedWidth = 2352 requestedHeight = 1080 outFrames = ClientWindowFrames{frame=[108,0][2460,1080] display=[108,0][2460,1080] parentFrame=[0,0][0,0] parentClippedByDisplayCutout=false} outSurfaceControl = Surface(name=com.ps2x.runner/android.app.NativeActivity)/@0x14f89cd
-12-11 17:53:01.335  1600  2148 I input_debug: package: com.ps2x.runner isPassWordInput: false inputType: 0 mMethodMap: false isKeyguardShowing: false enable: 0 isSplitScreen: false
-12-11 17:53:01.523  1600  3223 W WindowManager: Changing focus from Window{631cd15 u0 com.ps2x.runner/android.app.NativeActivity} to Window{bf3533d u0 com.termux/com.termux.app.TermuxActivity} displayId=0 Callers=com.android.server.wm.RootWindowContainer.updateFocusedWindowLocked:524 com.android.server.wm.WindowManagerService.updateFocusedWindowLocked:6384 com.android.server.wm.ActivityTaskManagerService.setResumedActivityUncheckLocked:5122 com.android.server.wm.TaskFragment.onActivityStateChanged:922 
-12-11 17:53:01.527  1600  2200 I ActivityManager: Applaunch from com.ps2x.runner to com.termux
-12-11 17:53:01.528  1600  2199 I TranOptimizeRAImpl: Applaunch from com.ps2x.runner to com.termux
-12-11 17:53:01.713  1600  2308 I WindowManager:   onAnimationFinished on win=Window{631cd15 u0 com.ps2x.runner/android.app.NativeActivity}
-=== GAME ===
---------- beginning of main
-12-11 17:53:01.231 13900 15879 I ps2x    : Using default boot file
-12-11 17:53:01.485 13900 15879 I ps2x    : Failed to open ELF file: /storage/emulated/0/ak_files/main.elf
-12-11 17:53:01.485 13900 15879 I ps2x    : Failed to load ELF file: /storage/emulated/0/ak_files/main.elf
+=== PID: 13901
+=== ALL
+12-11 17:56:44.955 17139 17139 W Monkey  : args: [-p, com.ps2x.runner, 1]
+12-11 17:56:44.955 17139 17139 W Monkey  :  arg: "com.ps2x.runner"
+12-11 17:56:44.955 17139 17139 W Monkey  : data="com.ps2x.runner"
+12-11 17:56:44.994  1600  3713 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.ps2x.runner/android.app.NativeActivity} from uid 2000
+12-11 17:56:44.998  1600  3713 I ActivityTaskManager: needHookReparentToDefaultDisplay: sourceRecord = null,r = ActivityRecord{1c5a8c9 u0 com.ps2x.runner/android.app.NativeActivity} t-1}, tda = null
+12-11 17:56:45.003  1600  3713 I PowerHalWrapper: <amsBoostResume> last:com.termux, next:com.ps2x.runner 
+12-11 17:56:45.006  4058 27168 I SmartPanel_SmartPanelService: activityCheck pkgName: com.ps2x.runner, className: android.app.NativeActivity isResume=false isDrawn = false
+12-11 17:56:45.008  1600  3718 I PowerHalWrapper: <amsBoostResume> last:com.termux, next:com.ps2x.runner 
+12-11 17:56:45.013  1600  3718 I PowerHalWrapper: amsBoostNotify pid:13506,activity:com.termux.app.TermuxActivity, package:com.termux, mProcessCreatePackcom.ps2x.runner 
+12-11 17:56:45.025  1600  1626 I PowerHalWrapper: amsBoostProcessCreate package:com.ps2x.runner 
+12-11 17:56:45.031  1600  1699 I ActivityManager: Start proc 13901:com.ps2x.runner/u0a433 for next-top-activity {com.ps2x.runner/android.app.NativeActivity}
+12-11 17:56:45.035 13901 13901 W usap64  : type=1400 audit(0.0:466850): avc: denied { read } for name="u:object_r:vendor_memfusion_size_prop:s0" dev="tmpfs" ino=483 scontext=u:r:untrusted_app:s0:c177,c257,c512,c768 tcontext=u:object_r:vendor_memfusion_size_prop:s0 tclass=file permissive=0 app=com.ps2x.runner
+12-11 17:56:45.035 13901 13901 W usap64  : type=1400 audit(0.0:466851): avc: denied { read } for name="u:object_r:vendor_memfusion_state_prop:s0" dev="tmpfs" ino=484 scontext=u:r:untrusted_app:s0:c177,c257,c512,c768 tcontext=u:object_r:vendor_memfusion_state_prop:s0 tclass=file permissive=0 app=com.ps2x.runner
+12-11 17:56:45.035 13901 13901 W usap64  : type=1400 audit(0.0:466852): avc: denied { read } for name="u:object_r:vendor_memfusion_tranlog_prop:s0" dev="tmpfs" ino=486 scontext=u:r:untrusted_app:s0:c177,c257,c512,c768 tcontext=u:object_r:vendor_memfusion_tranlog_prop:s0 tclass=file permissive=0 app=com.ps2x.runner
+12-11 17:56:45.039 13901 13901 I com.ps2x.runner: Using generational CollectorTypeCMC GC.
+12-11 17:56:45.057  1600  2080 I PowerHalWrapper: amsBoostNotify pid:13901,activity:android.app.NativeActivity, package:com.ps2x.runner, mProcessCreatePackcom.ps2x.runner 
+12-11 17:56:45.057  1600  2080 I mtkpower_client: [Legacy][PowerHal_Wrap_notifyAppState] com.ps2x.runner/android.app.NativeActivity pid=13901 state:1
+12-11 17:56:45.057  1600  2080 I game_scn: collectForegroundAppList packName=com.ps2x.runner, actName=android.app.NativeActivity, pid=13901, uid=10433, state:RESUMED
+12-11 17:56:45.057  1600  2080 I game_scn: powerNotifyForegroundApp multi_resumed_app_info: pid: 13901, packname: com.ps2x.runner, actname: android.app.NativeActivity
+12-11 17:56:45.058   863   947 I libPowerHal: [perfNotifyAppState] pack:com.ps2x.runner, act:android.app.NativeActivity, state:1, pid:13901, uid:10433, fps:-1
+12-11 17:56:45.058   863   947 I libPowerHal: [perfNotifyAppState] foreground:com.ps2x.runner, pid:13901, uid:10433
+12-11 17:56:45.058   863   947 I UxUtility: notifyForegroundApp pack:com.ps2x.runner, uid:10433
+12-11 17:56:45.058   863   896 I mtkpower@impl: [notifyAppState] pc:1, com.termux => com.ps2x.runner
+12-11 17:56:45.068  1600  2080 I TranSourceConnectManagerImpl: hookDisplayResumedActivityChanged displayId: 0 packageName: com.ps2x.runner
+12-11 17:56:45.069  1600  2200 I ActivityManager: Applaunch from com.termux to com.ps2x.runner
+12-11 17:56:45.069  1600  2199 I TranOptimizeRAImpl: Applaunch from com.termux to com.ps2x.runner
+12-11 17:56:45.076  4058 29512 I SmartPanel_SmartPanelService: activityCheck pkgName: com.ps2x.runner, className: android.app.NativeActivity isResume=false isDrawn = false
+12-11 17:56:45.077 13901 13901 W System  : ClassLoader referenced unknown path: 
+12-11 17:56:45.085 13901 13901 I LoadedApk: No resource references to update in package com.transsion.theme.icon
+12-11 17:56:45.092  4058 29512 I SmartPanel_SmartPanelService: activityCheck pkgName: com.ps2x.runner, className: android.app.NativeActivity isResume=true isDrawn = false
+12-11 17:56:45.096 13901 17168 I libMEOW_gift: open /data/performance/gift/arc.ini
+12-11 17:56:45.097 13901 17168 E QT      : [QT]file does not exist
+12-11 17:56:45.117 13901 13901 I MSYNC3-VariableRefreshRate: Variable refreshrate is disabled
+12-11 17:56:45.140 13901 17173 I ps2x    : Using default boot file
+12-11 17:56:45.173 13901 17172 I raylib  : Initializing raylib 5.5
+12-11 17:56:45.173 13901 17172 I raylib  : Platform backend: ANDROID
+12-11 17:56:45.173 13901 17172 I raylib  : Supported raylib modules:
+12-11 17:56:45.173 13901 17172 I raylib  :     > rcore:..... loaded (mandatory)
+12-11 17:56:45.173 13901 17172 I raylib  :     > rlgl:...... loaded (mandatory)
+12-11 17:56:45.173 13901 17172 I raylib  :     > rshapes:... loaded (optional)
+12-11 17:56:45.173 13901 17172 I raylib  :     > rtextures:. loaded (optional)
+12-11 17:56:45.173 13901 17172 I raylib  :     > rtext:..... loaded (optional)
+12-11 17:56:45.173 13901 17172 I raylib  :     > rmodels:... loaded (optional)
+12-11 17:56:45.173 13901 17172 I raylib  :     > raudio:.... loaded (optional)
+12-11 17:56:45.173 13901 17172 I raylib  : ANDROID: Window orientation set as landscape
+12-11 17:56:45.173 13901 17172 W raylib  : ANDROID: Window orientation changed to landscape
+12-11 17:56:45.173 13901 17172 I raylib  : PLATFORM: ANDROID: Initialized successfully
+12-11 17:56:45.177 13901 13901 I SurfaceFactory: [static] sSurfaceFactory = com.mediatek.view.impl.SurfaceFactoryImpl@a35780d
+12-11 17:56:45.177 13901 13901 W libc    : Access denied finding property "ro.vendor.tgpa_resolution_tuner"
+12-11 17:56:45.180 13901 13901 W libc    : Access denied finding property "ro.vendor.scaler_version"
+12-11 17:56:45.181 13901 13901 W libc    : Access denied finding property "ro.vendor.scaler_version"
+12-11 17:56:45.187 13901 17169 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-11 17:56:45.191  1600  3650 I TranThermalBacklightCtrl: cur package [com.ps2x.runner] is in TemperatureControlWhitelist
+12-11 17:56:45.198   887   944 I BufferQueueDebug: [com.ps2x.runner/android.app.NativeActivity#122037](this:0xb4000077d9426b88,id:-1,api:0,p:-1,c:-1) BufferQueue core=(887:/system/bin/surfaceflinger)
+12-11 17:56:45.209  1600  2351 W WindowManager: Changing focus from null to Window{19d006 u0 com.ps2x.runner/android.app.NativeActivity} displayId=0 Callers=com.android.server.wm.RootWindowContainer.updateFocusedWindowLocked:524 com.android.server.wm.WindowManagerService.updateFocusedWindowLocked:6384 com.android.server.wm.WindowManagerService.relayoutWindow:2641 com.android.server.wm.Session.relayout:267 
+12-11 17:56:45.211  1600  2351 I WindowManager: Relayout Window{19d006 u0 com.ps2x.runner/android.app.NativeActivity}: oldVis=4 newVis=0 focusMayChange = true requestedWidth = 2352 requestedHeight = 1080 outFrames = ClientWindowFrames{frame=[108,0][2460,1080] display=[108,0][2460,1080] parentFrame=[0,0][0,0] parentClippedByDisplayCutout=false} outSurfaceControl = Surface(name=com.ps2x.runner/android.app.NativeActivity)/@0xbd4d9de
+12-11 17:56:45.213 13901 13901 E FBI     : Can't load library: dlopen failed: library "libmagtsync.so" not found
+12-11 17:56:45.214 13901 13901 I config_debug: updateDecorCaptionStatus: {1.0 510mcc89mnc [en_US] ldltr sw360dp w784dp h336dp 480dpi nrml long land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2460, 1080) mAppBounds=Rect(108, 0 - 2460, 1080) mMaxBounds=Rect(0, 0 - 2460, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mMultiWindowMode=normal mMultiWindowId=0 mWindowResiable=6 mInLargeScreen=-1 mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90 mDisplayUniqueId=0} s.2 fontWeightAdjustment=0} fromMultiWindow: true
+12-11 17:56:45.226 13901 17172 I raylib  : DISPLAY: Upscaling required: Screen size (640x448) smaller than display size (2352x1080)
+12-11 17:56:45.227 13901 17172 I raylib  : DISPLAY: Device initialized successfully
+12-11 17:56:45.227 13901 17172 I raylib  :     > Display size: 2352 x 1080
+12-11 17:56:45.227 13901 17172 I raylib  :     > Screen size:  640 x 448
+12-11 17:56:45.227 13901 17172 I raylib  :     > Render size:  640 x 448
+12-11 17:56:45.227 13901 17172 I raylib  :     > Viewport offsets: 336, 0
+12-11 17:56:45.227 13901 17172 I raylib  : GL: Supported extensions count: 104
+12-11 17:56:45.227 13901 17172 I raylib  : GL: OpenGL device information:
+12-11 17:56:45.227 13901 17172 I raylib  :     > Vendor:   ARM
+12-11 17:56:45.227 13901 17172 I raylib  :     > Renderer: Mali-G57 MC2
+12-11 17:56:45.227 13901 17172 I raylib  :     > Version:  OpenGL ES 3.2 v1.r32p1-01eac0.394145956bc7cd8e697b330aba11e3d3
+12-11 17:56:45.227 13901 17172 I raylib  :     > GLSL:     OpenGL ES GLSL ES 3.20
+12-11 17:56:45.227 13901 17172 I raylib  : GL: VAO extension detected, VAO functions loaded successfully
+12-11 17:56:45.227 13901 17172 I raylib  : GL: NPOT textures extension detected, full NPOT textures supported
+12-11 17:56:45.227 13901 17172 I raylib  : GL: ETC1 compressed textures supported
+12-11 17:56:45.227 13901 17172 I raylib  : GL: ASTC compressed textures supported
+12-11 17:56:45.228 13901 17172 I raylib  : TEXTURE: [ID 1] Texture loaded successfully (1x1 | R8G8B8A8 | 1 mipmaps)
+12-11 17:56:45.228 13901 17172 I raylib  : TEXTURE: [ID 1] Default texture loaded successfully
+12-11 17:56:45.228 13901 17172 I mali    : [DebugProp] GPU Debug-Mechanism Disable !
+12-11 17:56:45.230 13901 17172 I raylib  : SHADER: [ID 1] Vertex shader compiled successfully
+12-11 17:56:45.231 13901 17172 I raylib  : SHADER: [ID 2] Fragment shader compiled successfully
+12-11 17:56:45.231 13901 17172 I raylib  : SHADER: [ID 3] Program shader loaded successfully
+12-11 17:56:45.231 13901 17172 I raylib  : SHADER: [ID 3] Default shader loaded successfully
+12-11 17:56:45.232 13901 17172 I raylib  : RLGL: Render batch vertex buffers loaded successfully in RAM (CPU)
+12-11 17:56:45.232 13901 17172 I raylib  : RLGL: Render batch vertex buffers loaded successfully in VRAM (GPU)
+12-11 17:56:45.232 13901 17172 I raylib  : RLGL: Default OpenGL state initialized successfully
+12-11 17:56:45.240  4058 29512 I SmartPanel_SmartPanelService: onWindowsDrawn pkgName: com.ps2x.runner, className: android.app.NativeActivity launchState=1 windowsDrawnDelayMs =245
+12-11 17:56:45.241 13901 17172 I raylib  : TEXTURE: [ID 2] Texture loaded successfully (128x128 | GRAY_ALPHA | 1 mipmaps)
+12-11 17:56:45.242 13901 17172 I raylib  : FONT: Default font loaded successfully (224 glyphs)
+12-11 17:56:45.242 13901 17172 I raylib  : TEXTURE: [ID 3] Texture loaded successfully (1x1 | R8G8B8A8 | 1 mipmaps)
+12-11 17:56:45.242 13901 17172 I raylib  : TEXTURE: [ID 3] Default texture loaded successfully
+12-11 17:56:45.242 13901 17172 I raylib  : SHADER: [ID 4] Vertex shader compiled successfully
+12-11 17:56:45.242 13901 17172 I raylib  : SHADER: [ID 5] Fragment shader compiled successfully
+12-11 17:56:45.242 13901 17172 I raylib  : SHADER: [ID 6] Program shader loaded successfully
+12-11 17:56:45.242 13901 17172 I raylib  : SHADER: [ID 6] Default shader loaded successfully
+12-11 17:56:45.243 13901 17172 I raylib  : RLGL: Render batch vertex buffers loaded successfully in RAM (CPU)
+12-11 17:56:45.243 13901 17172 I raylib  : RLGL: Render batch vertex buffers loaded successfully in VRAM (GPU)
+12-11 17:56:45.243 13901 17172 I raylib  : RLGL: Default OpenGL state initialized successfully
+12-11 17:56:45.243 13901 17172 I raylib  : TEXTURE: [ID 4] Texture loaded successfully (128x128 | GRAY_ALPHA | 1 mipmaps)
+12-11 17:56:45.243 13901 17172 I raylib  : FONT: Default font loaded successfully (224 glyphs)
+12-11 17:56:45.243 13901 17172 I raylib  : SYSTEM: Working Directory: /
+12-11 17:56:45.244 13901 17172 I AAudio  : AAudioStreamBuilder_openStream() called ----------------------------------------
+12-11 17:56:45.244 13901 17172 I AudioStreamBuilder: rate   =      0, channels  = 2, channelMask = 0x80000003, format   = 5, sharing = SH, dir = OUTPUT
+12-11 17:56:45.244 13901 17172 I AudioStreamBuilder: device =      0, sessionId = -1, perfMode = 12, callback: ON with frames = 480, error callback: ON
+12-11 17:56:45.244 13901 17172 I AudioStreamBuilder: usage  =      0, contentType = 0, inputPreset = 0, allowedCapturePolicy = 0
+12-11 17:56:45.244 13901 17172 I AudioStreamBuilder: privacy sensitive = false, opPackageName = (null), attributionTag = (null)
+12-11 17:56:45.258  1600  1623 I ActivityTaskManager: Displayed com.ps2x.runner/android.app.NativeActivity: +245ms
+12-11 17:56:45.260 13901 17172 I AudioTrack: createTrack_l(0): AUDIO_OUTPUT_FLAG_FAST successful; frameCount 1440 -> 1440
+12-11 17:56:45.262 13901 17172 I AAudio  : AAudioStreamBuilder_openStream() returns 0 = AAUDIO_OK for s#2 ----------------
+12-11 17:56:45.267  4058 29512 I THubApi : isTheMainScreen classname: android.app.NativeActivity  pkg:com.ps2x.runner
+12-11 17:56:45.280  4058  4058 I THubApi : isTheMainScreen classname: android.app.NativeActivity  pkg:com.ps2x.runner
+12-11 17:56:45.289  1600  1966 I input_debug: package: com.ps2x.runner isPassWordInput: false inputType: 0 mMethodMap: false isKeyguardShowing: false enable: 0 isSplitScreen: false
+12-11 17:56:45.328  4058 29512 I THubApi : isTheMainScreen classname: android.app.NativeActivity  pkg:com.ps2x.runner
+12-11 17:56:45.332  3230  3230 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1614 onStartInput(EditorInfo{EditorInfo{packageName=com.ps2x.runner, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=null, hintText=null, hintLocales=[], initialToolType=-1}}, false)
+12-11 17:56:45.334 13901 17172 I raylib  : AUDIO: Device initialized successfully
+12-11 17:56:45.334 13901 17172 I raylib  :     > Backend:       miniaudio | AAudio
+12-11 17:56:45.334 13901 17172 I raylib  :     > Format:        32-bit IEEE Floating Point -> 32-bit IEEE Floating Point
+12-11 17:56:45.334 13901 17172 I raylib  :     > Channels:      2 -> 2
+12-11 17:56:45.334 13901 17172 I raylib  :     > Sample rate:   48000 -> 48000
+12-11 17:56:45.334 13901 17172 I raylib  :     > Periods size:  1440
+12-11 17:56:45.334 13901 17172 I raylib  : TIMER: Target time per frame: 16.667 milliseconds
+12-11 17:56:45.344 13901 17173 I ps2x    : Failed to open ELF file: /storage/emulated/0/ak_files/main.elf
+12-11 17:56:45.344 13901 17173 I ps2x    : Failed to load ELF file: /storage/emulated/0/ak_files/main.elf
+12-11 17:56:45.347 13901 17172 I raylib  : AUDIO: Device closed successfully
+12-11 17:56:45.347 13901 17172 I raylib  : TEXTURE: [ID 4] Unloaded texture data from VRAM (GPU)
+12-11 17:56:45.347 13901 17172 I raylib  : SHADER: [ID 6] Default shader unloaded successfully
+12-11 17:56:45.347 13901 17172 I raylib  : TEXTURE: [ID 3] Default texture unloaded successfully
+12-11 17:56:45.349  4058 29512 I THubApi : isTheMainScreen classname: android.app.NativeActivity  pkg:com.ps2x.runner
+12-11 17:56:45.368 13901 17172 E Surface : freeAllBuffers: 1 buffers were freed while being dequeued!
+12-11 17:56:45.373 13901 17172 I raylib  : Window closed successfully
+12-11 17:56:45.388  1600  2147 I PowerHalWrapper: <amsBoostResume> last:com.ps2x.runner, next:com.termux 
+12-11 17:56:45.389  1600  2147 I PowerHalWrapper: amsBoostNotify pid:13506,activity:com.termux.app.TermuxActivity, package:com.termux, mProcessCreatePackcom.ps2x.runner 
+12-11 17:56:45.389  1600  2147 I game_scn: powerNotifyForegroundApp multi_resumed_app_info: pid: 13901, packname: com.ps2x.runner, actname: android.app.NativeActivity
+12-11 17:56:45.390  1600  2147 W WindowManager: Changing focus from Window{19d006 u0 com.ps2x.runner/android.app.NativeActivity} to Window{bf3533d u0 com.termux/com.termux.app.TermuxActivity} displayId=0 Callers=com.android.server.wm.RootWindowContainer.updateFocusedWindowLocked:524 com.android.server.wm.WindowManagerService.updateFocusedWindowLocked:6384 com.android.server.wm.ActivityTaskManagerService.setResumedActivityUncheckLocked:5122 com.android.server.wm.TaskFragment.onActivityStateChanged:922 
+12-11 17:56:45.391   863   896 I mtkpower@impl: [notifyAppState] pc:0, com.ps2x.runner => com.termux
+12-11 17:56:45.393  1600  2200 I ActivityManager: Applaunch from com.ps2x.runner to com.termux
+12-11 17:56:45.393  1600  2199 I TranOptimizeRAImpl: Applaunch from com.ps2x.runner to com.termux
+12-11 17:56:45.409  1600  2147 I PowerHalWrapper: amsBoostNotify pid:13901,activity:android.app.NativeActivity, package:com.ps2x.runner, mProcessCreatePackcom.ps2x.runner 
+12-11 17:56:45.410  1600  2147 I mtkpower_client: [Legacy][PowerHal_Wrap_notifyAppState] com.ps2x.runner/android.app.NativeActivity pid=13901 state:0
+12-11 17:56:45.410  1600  2147 I game_scn: collectForegroundAppList packName=com.ps2x.runner, actName=android.app.NativeActivity, pid=13901, uid=10433, state:PAUSED
+12-11 17:56:45.410   863   947 I libPowerHal: [perfNotifyAppState] pack:com.ps2x.runner, act:android.app.NativeActivity, state:0, pid:13901, uid:10433, fps:-1
+12-11 17:56:45.765  1600  1626 I PowerHalWrapper: amsBoostNotify pid:13901,activity:android.app.NativeActivity, package:com.ps2x.runner, mProcessCreatePackcom.ps2x.runner 
+12-11 17:56:45.765  1600  1626 I mtkpower_client: [Legacy][PowerHal_Wrap_notifyAppState] com.ps2x.runner/android.app.NativeActivity pid=13901 state:0
+12-11 17:56:45.765  1600  1626 I game_scn: collectForegroundAppList packName=com.ps2x.runner, actName=android.app.NativeActivity, pid=13901, uid=10433, state:PAUSED
+12-11 17:56:45.766   863   947 I libPowerHal: [perfNotifyAppState] pack:com.ps2x.runner, act:android.app.NativeActivity, state:0, pid:13901, uid:10433, fps:-1
+12-11 17:56:45.784  1600  2147 W InputManager-JNI: Input channel object '19d006 com.ps2x.runner/android.app.NativeActivity (client)' was disposed without first being removed with the input manager!
+12-11 17:56:45.796  1600  3778 W InputManager-JNI: Input channel object 'Letterbox_left_ActivityRecord{1c5a8c9 u0 com.ps2x.runner/android.app.NativeActivity} t3566} (client)' was disposed without first being removed with the input manager!
+12-11 17:56:45.797  1600  3778 W InputManager-JNI: Input channel object 'Letterbox_top_ActivityRecord{1c5a8c9 u0 com.ps2x.runner/android.app.NativeActivity} t3566} (client)' was disposed without first being removed with the input manager!
+12-11 17:56:45.797  1600  3778 W InputManager-JNI: Input channel object 'Letterbox_right_ActivityRecord{1c5a8c9 u0 com.ps2x.runner/android.app.NativeActivity} t3566} (client)' was disposed without first being removed with the input manager!
+12-11 17:56:45.797  1600  3778 W InputManager-JNI: Input channel object 'Letterbox_bottom_ActivityRecord{1c5a8c9 u0 com.ps2x.runner/android.app.NativeActivity} t3566} (client)' was disposed without first being removed with the input manager!
+12-11 17:56:45.807   887   887 I BufferQueueDebug: [com.ps2x.runner/android.app.NativeActivity#122037](this:0xb4000077d9426b88,id:-1,api:0,p:-1,c:887) onDestructor()
+12-11 17:57:02.346 13901 17155 W com.ps2x.runner: Cleared Reference was only reachable from finalizer (only reported once)
+12-11 17:57:02.351 13901 13901 W FinalizerDaemon: type=1400 audit(0.0:466952): avc: denied { getopt } for path="/dev/socket/usap_pool_primary" scontext=u:r:untrusted_app:s0:c177,c257,c512,c768 tcontext=u:r:zygote:s0 tclass=unix_stream_socket permissive=0 app=com.ps2x.runner
+12-11 17:57:13.944  1600  3721 I PowerHalWrapper: amsBoostNotify pid:13506,activity:com.termux.app.TermuxActivity, package:com.termux, mProcessCreatePackcom.ps2x.runner 
+12-11 17:57:13.945  1600  1626 I PowerHalWrapper: amsBoostNotify pid:13506,activity:com.termux.app.TermuxActivity, package:com.termux, mProcessCreatePackcom.ps2x.runner 
+12-11 17:57:14.846  1600  1763 I PowerHalWrapper: amsBoostNotify pid:13506,activity:com.termux.app.TermuxActivity, package:com.termux, mProcessCreatePackcom.ps2x.runner 
+12-11 17:57:15.068  1600  3721 I PowerHalWrapper: amsBoostNotify pid:26432,activity:com.android.permissioncontroller.permission.ui.GrantPermissionsActivity, package:com.google.android.permissioncontroller, mProcessCreatePackcom.ps2x.runner 
+12-11 17:57:15.080  1600  3721 I PowerHalWrapper: amsBoostNotify pid:13506,activity:com.termux.app.TermuxActivity, package:com.termux, mProcessCreatePackcom.ps2x.runner 
+12-11 17:57:15.286  1600  1613 I PowerHalWrapper: amsBoostNotify pid:13506,activity:com.termux.app.TermuxActivity, package:com.termux, mProcessCreatePackcom.ps2x.runner 
+=== EXIT INFO
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 2026-12-11 17:50:09.482
+  package: com.ps2x.runner
+    Historical Process Exit for uid=10433
+        ApplicationExitInfo #0:
+          timestamp=2026-12-11 17:56:44.705 pid=13900 realUid=10433 packageUid=10433 definingUid=10433 user=0
+          process=com.ps2x.runner reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=400 pss=33MB rss=142MB description=stop com.ps2x.runner due to from pid 17134 state=empty trace=null
+        ApplicationExitInfo #1:
+          timestamp=2026-12-11 17:50:28.029 pid=15987 realUid=10433 packageUid=10433 definingUid=10433 user=0
+          process=com.ps2x.runner reason=5 (APP CRASH(NATIVE)) subreason=0 (UNKNOWN) status=6
+          importance=100 pss=0.00 rss=0.00 description=crash state=empty trace=null
+        ApplicationExitInfo #2:
+          timestamp=2026-12-11 17:25:18.979 pid=15758 realUid=10433 packageUid=10433 definingUid=10433 user=0
+          process=com.ps2x.runner reason=5 (APP CRASH(NATIVE)) subreason=0 (UNKNOWN) status=6
+          importance=100 pss=35MB rss=147MB description=crash state=empty trace=null
+        ApplicationExitInfo #3:
+          timestamp=2026-12-11 17:23:26.156 pid=9019 realUid=10433 packageUid=10433 definingUid=10433 user=0
+          process=com.ps2x.runner reason=5 (APP CRASH(NATIVE)) subreason=0 (UNKNOWN) status=6
+          importance=100 pss=0.00 rss=0.00 description=crash state=empty trace=null
+        ApplicationExitInfo #4:
+          timestamp=2026-12-11 17:23:15.882 pid=9018 realUid=10433 packageUid=10433 definingUid=10433 user=0
+          process=com.ps2x.runner reason=5 (APP CRASH(NATIVE)) subreason=0 (UNKNOWN) status=6
+          importance=100 pss=0.00 rss=0.00 description=crash state=empty trace=null
+        ApplicationExitInfo #5:
+          timestamp=2026-12-11 17:23:11.235 pid=29241 realUid=10433 packageUid=10433 definingUid=10433 user=0
+          process=com.ps2x.runner reason=5 (APP CRASH(NATIVE)) subreason=0 (UNKNOWN) status=6
+          importance=100 pss=0.00 rss=0.00 description=crash state=empty trace=null

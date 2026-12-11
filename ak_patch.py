@@ -14,14 +14,16 @@ def edit(file, old, new):
     p.write_text(s.replace(old, new))
     print("patched:", file)
 
-# 1. atfile0: = extracted NAND root, atfile1: = asset volume
+# 1. atfile0: = NAND root, atfile1: to atfile6: = the asset volumes at N * 0x08000000
 edit("ps2xIOP/src/ps2_path.cpp",
      "        const std::string lower = lowerAscii(value);\n",
      "        const std::string lower = lowerAscii(value);\n"
-     "        if (lower.rfind(\"atfile0:\", 0u) == 0u)\n"
-     "            return parsePs2Path(\"host0:\" + std::string(value.substr(8)));\n"
-     "        if (lower.rfind(\"atfile1:\", 0u) == 0u)\n"
-     "            return parsePs2Path(\"host0:vol_08000000/\" + std::string(value.substr(8)));\n")
+     "        if (lower.size() >= 8u && lower.rfind(\"atfile\", 0u) == 0u && lower[7] == ':' && lower[6] >= '0' && lower[6] <= '6')\n"
+     "        {\n"
+     "            static const char *const volumes[] = {\"\", \"vol_08000000/\", \"vol_10000000/\", \"vol_18000000/\",\n"
+     "                                                  \"vol_20000000/\", \"vol_28000000/\", \"vol_30000000/\"};\n"
+     "            return parsePs2Path(std::string(\"host0:\") + volumes[lower[6] - '0'] + std::string(value.substr(8)));\n"
+     "        }\n")
 
 system = "ps2xRuntime/src/lib/Kernel/Syscalls/System.cpp"
 # 2. main stack sits below 0x1F00000: keep the callback stacks above it, end the heap below it

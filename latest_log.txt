@@ -1,0 +1,526 @@
+--------- beginning of main
+12-11 11:41:46.746 22930 25490 I ps2x    : Using default boot file
+12-11 11:41:46.978 22930 25490 I ps2x    : Loading segment: 0x100000 - 0x463790 (filesz: 0x27bdc8, memsz: 0x363790)
+12-11 11:41:47.003 22930 25490 I ps2x    : Registered code region: 100000 - 37bdc8ELF file loaded successfully. Entry point: 0x100134Starting execution at address 0x100134[SetupHeap] base=0x463790 alignedBase=0x463790 size=0xffffffff runtimeBase=0x463790 runtimeEnd=0x463790
+12-11 11:41:48.974 22930 25490 I ps2x    : [run:tick] tick=120 pc=0x163808 ra=0x163808 sp=0x3effe20 gp=0x381b70 dispfb1=0x1400 display1=0x1bf27f00000000 activeThreads=1 dma=0 gif=0 gsw=0 vif=0
+12-11 11:41:51.937 22930 25490 I ps2x    : [IOP/RPC trace:unhandled] sid=0x0 rpc=0x4 pc=0x1db578 ra=0x1db578 send=0x446040/16 recv=0x3efff60/32 sendBytes=[00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00] loadedModules=[]
+12-11 11:41:51.941 22930 25490 I ps2x    : [SifInitRpc] Initialized[AK LOADFILE] rom0:UDNL args=atfile0:S147IOPRP loaded
+12-11 11:41:51.942 22930 25490 I ps2x    : [sceSifSetReg] reg=0x4 prev=0x20000 value=0x10000 pc=0x20a828 ra=0x1dc380
+12-11 11:41:51.942 22930 25490 I ps2x    : [sceSifSetReg] reg=0x4 prev=0x10000 value=0x20000 pc=0x20a828 ra=0x1dc38c
+12-11 11:41:51.942 22930 25490 I ps2x    : [sceSifSetReg] reg=0x80000002 prev=0x0 value=0x0 pc=0x20a828 ra=0x1dc39c
+12-11 11:41:51.942 22930 25490 I ps2x    : [sceSifSetReg] reg=0x80000000 prev=0x0 value=0x0 pc=0x20a828 ra=0x1dc3a8
+12-11 11:41:51.944 22930 25490 I ps2x    : [IOP/RPC trace:unhandled] sid=0x1470000 rpc=0x5 pc=0x1db434 ra=0x1db434 send=0x446040/16 recv=0x446040/16 sendBytes=[00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00] loadedModules=[]
+12-11 11:41:51.946 22930 25490 I ps2x    : [ps2xIOP] [IOP printf] == S147LINK (1/2)@34 
+12-11 11:41:51.946 22930 25490 I ps2x    : [ps2xIOP] [IOP printf] v2.07 ==
+12-11 11:41:51.946 22930 25490 I ps2x    : 
+12-11 11:41:51.947 22930 25490 I ps2x    : [ps2xIOP] [IOP] loaded IRX id=1 entry=0x10000 base=0x10000 start=0 args="2 1 34 "
+12-11 11:41:51.947 22930 25490 I ps2x    : [SIF module] load-emulated id=1 ref=1 path="atfile0:modules/system147/iolib/s147link.irx"
+12-11 11:41:51.948 22930 25490 I ps2x    : [ps2xIOP] [IOP] loaded IRX id=2 entry=0x2bb48 base=0x28700 start=0 exports=padman
+12-11 11:41:51.948 22930 25490 I ps2x    : [SIF module] load-emulated id=2 ref=1 path="atfile0:modules/sce/padman.irx"
+12-11 11:41:51.949 22930 25490 I ps2x    : [ps2xIOP] [IOP] loaded IRX id=3 entry=0x33700 base=0x33700 start=0 exports=nuFile
+12-11 11:41:51.949 22930 25490 I ps2x    : [SIF module] load-emulated id=3 ref=1 path="atfile0:modules/nulib/nuFile.irx"
+12-11 11:41:51.950 22930 25490 I ps2x    : [ps2xIOP] [IOP] loaded IRX id=4 entry=0x4fab0 base=0x4fa00 start=0 exports=libsd
+12-11 11:41:51.950 22930 25490 I ps2x    : [SIF module] load-emulated id=4 ref=1 path="atfile0:modules/sce/libsd.irx"
+12-11 11:41:51.950 22930 25490 I ps2x    : [ps2xIOP] [IOP] loaded IRX id=5 entry=0x55700 base=0x55700 start=0 exports=modhsyn
+12-11 11:41:51.951 22930 25490 I ps2x    : [SIF module] load-emulated id=5 ref=1 path="atfile0:modules/sce/modhsyn.irx"
+12-11 11:41:51.951 22930 25490 I ps2x    : [ps2xIOP] [IOP] loaded IRX id=6 entry=0x65d00 base=0x65d00 start=0 exports=modsein
+12-11 11:41:51.951 22930 25490 I ps2x    : [SIF module] load-emulated id=6 ref=1 path="atfile0:modules/sce/modsein.irx"
+12-11 11:41:51.952 22930 25490 I ps2x    : [ps2xIOP] [IOP] loaded IRX id=7 entry=0x68bc8 base=0x67c00 start=2
+12-11 11:41:51.952 22930 25490 I ps2x    : [SIF module] load-emulated id=7 ref=1 path="atfile0:modules/nulib/nuSound.irx"
+12-11 11:41:51.952 22930 25490 I ps2x    : [ps2xIOP] [IOP] loaded IRX id=8 entry=0x6d700 base=0x6d700 start=0
+12-11 11:41:51.952 22930 25490 I ps2x    : [SIF module] load-emulated id=8 ref=1 path="atfile0:modules/nulib/nuSndStr.irx"
+12-11 11:41:51.955 22930 25490 I ps2x    : PS2 GsSetCrt: interlaced=1, videoMode=2, frameMode=0
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:gif] idx=0 size=480 nloop=9 flg=0 nreg=1 ctx0fbp=0 ctx1fbp=0
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:reg] idx=0 reg=0x1c value=0x0
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:reg] idx=1 reg=0x3b value=0x8000000080
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:texa] idx=0 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:copy-reg] reg=0x49 value=0x0 primCtxt=0 ctx0fbp=0 ctx1fbp=0
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:reg] idx=2 reg=0x18 value=0x0
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:reg] idx=3 reg=0x40 value=0x0
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:reg] idx=4 reg=0x42 value=0x44
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:reg] idx=5 reg=0x47 value=0x50002
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:reg] idx=6 reg=0x4c value=0xa0000
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:copy-reg] reg=0x15 value=0x60 primCtxt=0 ctx0fbp=0 ctx1fbp=0
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:reg] idx=7 reg=0x19 value=0x0
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:copy-reg] reg=0x19 value=0x0 primCtxt=0 ctx0fbp=0 ctx1fbp=0
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:reg] idx=8 reg=0x41 value=0x0
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:copy-reg] reg=0x41 value=0x0 primCtxt=0 ctx0fbp=0 ctx1fbp=0
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:reg] idx=9 reg=0x43 value=0x44
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:copy-reg] reg=0x43 value=0x44 primCtxt=0 ctx0fbp=0 ctx1fbp=0
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:reg] idx=10 reg=0x48 value=0x50002
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:copy-reg] reg=0x48 value=0x50002 primCtxt=0 ctx0fbp=0 ctx1fbp=0
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:reg] idx=11 reg=0x4d value=0xa0000
+12-11 11:41:51.955 22930 25490 I ps2x    : [gs:copy-reg] reg=0x4d value=0xa0000 primCtxt=0 ctx0fbp=0 ctx1fbp=0
+12-11 11:41:51.956 22930 25490 I ps2x    : [gs:reg] idx=12 reg=0x50 value=0x1000000000000
+12-11 11:41:51.956 22930 25490 I ps2x    : [gs:reg] idx=13 reg=0x51 value=0x0
+12-11 11:41:51.956 22930 25490 I ps2x    : [gs:reg] idx=14 reg=0x52 value=0x40000000040
+12-11 11:41:51.956 22930 25490 I ps2x    : [gs:reg] idx=15 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=16 reg=0x50 value=0x1040000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=17 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=18 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=19 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=20 reg=0x50 value=0x1080000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=21 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=22 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=23 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=24 reg=0x50 value=0x10c0000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=25 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=26 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=27 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=28 reg=0x50 value=0x1100000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=29 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=30 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=31 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=32 reg=0x50 value=0x1140000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=33 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=34 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=35 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=36 reg=0x50 value=0x1180000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=37 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=38 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=39 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=40 reg=0x50 value=0x11c0000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=41 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=42 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=43 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=44 reg=0x50 value=0x1200000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=45 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=46 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=47 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=48 reg=0x50 value=0x1240000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=49 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=50 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=51 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=52 reg=0x50 value=0x1280000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=53 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=54 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=55 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=56 reg=0x50 value=0x12c0000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=57 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=58 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=59 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=60 reg=0x50 value=0x1300000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=61 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=62 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=63 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=64 reg=0x50 value=0x1340000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=65 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=66 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=67 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=68 reg=0x50 value=0x1380000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=69 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=70 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=71 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=72 reg=0x50 value=0x13c0000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=73 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=74 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=75 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=76 reg=0x50 value=0x1000000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=77 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=78 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=79 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=80 reg=0x50 value=0x1040000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=81 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=82 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=83 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=84 reg=0x50 value=0x1080000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=85 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=86 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=87 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=88 reg=0x50 value=0x10c0000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=89 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=90 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=91 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=92 reg=0x50 value=0x1100000000000
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=93 reg=0x51 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=94 reg=0x52 value=0x40000000040
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=95 reg=0x53 value=0x0
+12-11 11:41:51.964 22930 25490 I ps2x    : [gs:reg] idx=96 reg=0x50 value=0x1140000000000
+12-11 11:41:51.965 22930 25490 I ps2x    : [gs:reg] idx=97 reg=0x51 value=0x0
+12-11 11:41:51.965 22930 25490 I ps2x    : [gs:reg] idx=98 reg=0x52 value=0x40000000040
+12-11 11:41:51.965 22930 25490 I ps2x    : [gs:reg] idx=99 reg=0x53 value=0x0
+12-11 11:41:51.965 22930 25490 I ps2x    : [gs:reg] idx=100 reg=0x50 value=0x1180000000000
+12-11 11:41:51.965 22930 25490 I ps2x    : [gs:reg] idx=101 reg=0x51 value=0x0
+12-11 11:41:51.965 22930 25490 I ps2x    : [gs:reg] idx=102 reg=0x52 value=0x40000000040
+12-11 11:41:51.965 22930 25490 I ps2x    : [gs:reg] idx=103 reg=0x53 value=0x0
+12-11 11:41:51.965 22930 25490 I ps2x    : [gs:reg] idx=104 reg=0x50 value=0x11c0000000000
+12-11 11:41:51.965 22930 25490 I ps2x    : [gs:reg] idx=105 reg=0x51 value=0x0
+12-11 11:41:51.965 22930 25490 I ps2x    : [gs:reg] idx=106 reg=0x52 value=0x40000000040
+12-11 11:41:51.965 22930 25490 I ps2x    : [gs:reg] idx=107 reg=0x53 value=0x0
+12-11 11:41:51.966 22930 25490 I ps2x    : [gs:reg] idx=108 reg=0x50 value=0x1200000000000
+12-11 11:41:51.966 22930 25490 I ps2x    : [gs:reg] idx=109 reg=0x51 value=0x0
+12-11 11:41:51.966 22930 25490 I ps2x    : [gs:reg] idx=110 reg=0x52 value=0x40000000040
+12-11 11:41:51.966 22930 25490 I ps2x    : [gs:reg] idx=111 reg=0x53 value=0x0
+12-11 11:41:51.966 22930 25490 I ps2x    : [gs:reg] idx=112 reg=0x50 value=0x1240000000000
+12-11 11:41:51.966 22930 25490 I ps2x    : [gs:reg] idx=113 reg=0x51 value=0x0
+12-11 11:41:51.966 22930 25490 I ps2x    : [gs:reg] idx=114 reg=0x52 value=0x40000000040
+12-11 11:41:51.966 22930 25490 I ps2x    : [gs:reg] idx=115 reg=0x53 value=0x0
+12-11 11:41:51.967 22930 25490 I ps2x    : [gs:reg] idx=116 reg=0x50 value=0x1280000000000
+12-11 11:41:51.967 22930 25490 I ps2x    : [gs:reg] idx=117 reg=0x51 value=0x0
+12-11 11:41:51.967 22930 25490 I ps2x    : [gs:reg] idx=118 reg=0x52 value=0x40000000040
+12-11 11:41:51.967 22930 25490 I ps2x    : [gs:reg] idx=119 reg=0x53 value=0x0
+12-11 11:41:51.967 22930 25490 I ps2x    : [gs:reg] idx=120 reg=0x50 value=0x12c0000000000
+12-11 11:41:51.967 22930 25490 I ps2x    : [gs:reg] idx=121 reg=0x51 value=0x0
+12-11 11:41:51.967 22930 25490 I ps2x    : [gs:reg] idx=122 reg=0x52 value=0x40000000040
+12-11 11:41:51.967 22930 25490 I ps2x    : [gs:reg] idx=123 reg=0x53 value=0x0
+12-11 11:41:51.967 22930 25490 I ps2x    : [gs:reg] idx=124 reg=0x50 value=0x1300000000000
+12-11 11:41:51.967 22930 25490 I ps2x    : [gs:reg] idx=125 reg=0x51 value=0x0
+12-11 11:41:51.967 22930 25490 I ps2x    : [gs:reg] idx=126 reg=0x52 value=0x40000000040
+12-11 11:41:51.967 22930 25490 I ps2x    : [gs:reg] idx=127 reg=0x53 value=0x0
+12-11 11:41:51.972 22930 25490 I ps2x    : [sceGsSyncVCallback:set] new=0x1911f8 old=0x0 callerPc=0x100768 callerRa=0x100768 gp=0x381b70 sp=0x3efffa0
+12-11 11:41:51.972 22930 25490 I ps2x    : [IOP/RPC trace:unhandled] sid=0x0 rpc=0x1 pc=0x1e76e4 ra=0x1e76e4 send=0x448200/128 recv=0x448200/128 sendBytes=[00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00] loadedModules=[atfile0:modules/nulib/nusndstr.irx; atfile0:modules/nulib/nusound.irx; atfile0:modules/sce/modsein.irx; atfile0:modules/sce/modhsyn.irx; atfile0:modules/sce/libsd.irx; atfile0:modules/nulib/nufile.irx]
+12-11 11:41:51.977 22930 25490 I ps2x    : [SifRegisterRpc] sid=0x4e554645 sd=0x411220[IOP/RPC trace:unhandled] sid=0x80000006 rpc=0xff pc=0x212a68 ra=0x212a68 send=0x0/0 recv=0x45dbc0/4 sendBytes=[] loadedModules=[atfile0:modules/nulib/nusndstr.irx; atfile0:modules/nulib/nusound.irx; atfile0:modules/sce/modsein.irx; atfile0:modules/sce/modhsyn.irx; atfile0:modules/sce/libsd.irx; atfile0:modules/nulib/nufile.irx]
+12-11 11:41:51.988 22930 25490 I ps2x    : [gs:gif] idx=1 size=48 nloop=2 flg=0 nreg=1 ctx0fbp=0 ctx1fbp=0
+12-11 11:41:51.988 22930 25490 I ps2x    : [gs:gif] idx=2 size=208 nloop=12 flg=0 nreg=1 ctx0fbp=0 ctx1fbp=0
+12-11 11:41:51.988 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x116 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:gif] idx=3 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x116 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:packed-xyz] idx=0 x=0 y=0 z=0x0 kick=1 prim=6
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:kick] idx=0 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:packed-xyz] idx=1 x=1016 y=512 z=0x0 kick=1 prim=6
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:kick] idx=1 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x156 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:packed-xyz] idx=2 x=0 y=0 z=0x0 kick=1 prim=6
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:kick] idx=2 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x400 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x3f8 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x116 primCtxt=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:packed-xyz] idx=3 x=0 y=512 z=0x0 kick=1 prim=6
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:kick] idx=3 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:packed-xyz] idx=4 x=1016 y=1024 z=0x0 kick=1 prim=6
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:kick] idx=4 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x156 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:packed-xyz] idx=5 x=0 y=512 z=0x0 kick=1 prim=6
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:kick] idx=5 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x400 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x3f8 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x116 primCtxt=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:packed-xyz] idx=6 x=0 y=1024 z=0x0 kick=1 prim=6
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:kick] idx=6 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:packed-xyz] idx=7 x=1016 y=1536 z=0x0 kick=1 prim=6
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:kick] idx=7 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x156 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:packed-xyz] idx=8 x=0 y=1024 z=0x0 kick=1 prim=6
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:kick] idx=8 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x400 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x3f8 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x116 primCtxt=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:packed-xyz] idx=9 x=0 y=1536 z=0x0 kick=1 prim=6
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:kick] idx=9 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:packed-xyz] idx=10 x=1016 y=2048 z=0x0 kick=1 prim=6
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:kick] idx=10 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x156 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:packed-xyz] idx=11 x=0 y=5632 z=0x0 kick=1 prim=6
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:kick] idx=11 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x400 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x3f8 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.989 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x116 primCtxt=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=12 x=0 y=6144 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=12 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=13 x=1016 y=6656 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=13 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x156 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=14 x=0 y=6144 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=14 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x400 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x3f8 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x116 primCtxt=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=15 x=0 y=6656 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=15 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=16 x=1016 y=7168 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=16 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x156 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=17 x=0 y=6656 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=17 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x400 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x3f8 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x116 primCtxt=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=18 x=0 y=3072 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=18 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=19 x=1016 y=3584 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=19 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x156 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=20 x=0 y=3072 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=20 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x400 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x3f8 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x116 primCtxt=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=21 x=0 y=3584 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=21 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=22 x=1016 y=4096 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=22 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x156 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=23 x=0 y=3584 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=23 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x400 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x3f8 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:gif] idx=4 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x116 primCtxt=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=24 x=0 y=4096 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=24 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=25 x=1016 y=4608 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=25 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x156 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=26 x=0 y=4096 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=26 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x400 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x3f8 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x116 primCtxt=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=27 x=0 y=4608 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=27 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=28 x=1016 y=5120 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=28 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x156 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=29 x=0 y=4608 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=29 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x400 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x3f8 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x116 primCtxt=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=30 x=0 y=5120 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=30 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=31 x=1016 y=5632 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=31 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x156 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=32 x=0 y=5120 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=32 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x400 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x3f8 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x116 primCtxt=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=33 x=0 y=5632 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=33 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=34 x=1016 y=6144 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=34 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x156 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=35 x=0 y=5632 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=35 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x400 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x3f8 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x116 primCtxt=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=36 x=0 y=6144 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=36 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:packed-xyz] idx=37 x=1016 y=6656 z=0x0 kick=1 prim=6
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:kick] idx=37 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.990 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x156 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.991 22930 25490 I ps2x    : [gs:packed-xyz] idx=38 x=0 y=6144 z=0x0 kick=1 prim=6
+12-11 11:41:51.991 22930 25490 I ps2x    : [gs:kick] idx=38 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.991 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x400 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.991 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x7f8 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.991 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x116 primCtxt=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.991 22930 25490 I ps2x    : [gs:packed-xyz] idx=39 x=0 y=6656 z=0x0 kick=1 prim=6
+12-11 11:41:51.991 22930 25490 I ps2x    : [gs:kick] idx=39 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.991 22930 25490 I ps2x    : [gs:packed-xyz] idx=40 x=1016 y=7168 z=0x0 kick=1 prim=6
+12-11 11:41:51.991 22930 25490 I ps2x    : [gs:kick] idx=40 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.991 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x156 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.991 22930 25490 I ps2x    : [gs:packed-xyz] idx=41 x=1024 y=2559 z=0x0 kick=1 prim=6
+12-11 11:41:51.991 22930 25490 I ps2x    : [gs:kick] idx=41 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.991 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x400 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.991 22930 25490 I ps2x    : [gs:copy-reg] reg=0x0 value=0x7f8 primCtxt=0 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.991 22930 25490 I ps2x    : [gs:gif] idx=5 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=42 x=1024 y=0 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=42 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=43 x=2040 y=511 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=43 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=44 x=1024 y=0 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=44 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=45 x=1024 y=511 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=45 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=46 x=2040 y=1023 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=46 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=47 x=1024 y=511 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=47 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=48 x=1024 y=1023 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=48 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=49 x=2040 y=1535 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=49 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=50 x=1024 y=1023 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=50 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=51 x=1024 y=1535 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=51 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=52 x=2040 y=2047 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=52 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=53 x=1024 y=5631 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=53 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=54 x=1024 y=6143 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=54 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=55 x=2040 y=6655 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=55 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=56 x=1024 y=6143 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=56 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=57 x=1024 y=6655 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=57 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=58 x=2040 y=7167 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=58 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=59 x=1024 y=6655 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=59 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=60 x=1024 y=3071 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=60 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=61 x=2040 y=3583 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=61 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=62 x=1024 y=3071 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=62 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:packed-xyz] idx=63 x=1024 y=3583 z=0x0 kick=1 prim=6
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=63 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=64 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.992 22930 25490 I ps2x    : [gs:kick] idx=65 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:gif] idx=6 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=66 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=67 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=68 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=69 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=70 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=71 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=72 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=73 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=74 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=75 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=76 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=77 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=78 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=79 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=80 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=81 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=82 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=83 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:gif] idx=7 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=84 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=85 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=86 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=87 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=88 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=89 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=90 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=91 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=92 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=93 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=94 drawing=1 prim=6 vtxCount=2
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:kick] idx=95 drawing=1 prim=6 vtxCount=1
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:gif] idx=8 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:gif] idx=9 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:gif] idx=10 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:gif] idx=11 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.993 22930 25490 I ps2x    : [gs:gif] idx=12 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.994 22930 25490 I ps2x    : [gs:gif] idx=13 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.994 22930 25490 I ps2x    : [gs:gif] idx=14 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.994 22930 25490 I ps2x    : [gs:gif] idx=15 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.994 22930 25490 I ps2x    : [gs:gif] idx=16 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.994 22930 25490 I ps2x    : [gs:gif] idx=17 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.994 22930 25490 I ps2x    : [gs:gif] idx=18 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.994 22930 25490 I ps2x    : [gs:gif] idx=19 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.995 22930 25490 I ps2x    : [gs:gif] idx=20 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.995 22930 25490 I ps2x    : [gs:gif] idx=21 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.995 22930 25490 I ps2x    : [gs:gif] idx=22 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.995 22930 25490 I ps2x    : [gs:gif] idx=23 size=48 nloop=2 flg=0 nreg=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:51.995 22930 25490 I ps2x    : [gs:texa] idx=1 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.003 22930 25490 I ps2x    : [gs:gif] idx=24 size=48 nloop=2 flg=0 nreg=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.003 22930 25490 I ps2x    : [gs:gif] idx=25 size=208 nloop=12 flg=0 nreg=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.003 22930 25490 I ps2x    : [gs:gif] idx=26 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.003 22930 25490 I ps2x    : [gs:gif] idx=27 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.003 22930 25490 I ps2x    : [gs:gif] idx=28 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.003 22930 25490 I ps2x    : [gs:gif] idx=29 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.004 22930 25490 I ps2x    : [gs:gif] idx=30 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.004 22930 25490 I ps2x    : [gs:gif] idx=31 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.004 22930 25490 I ps2x    : [gs:gif] idx=32 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.004 22930 25490 I ps2x    : [gs:gif] idx=33 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.004 22930 25490 I ps2x    : [gs:gif] idx=34 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.004 22930 25490 I ps2x    : [gs:gif] idx=35 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.004 22930 25490 I ps2x    : [gs:gif] idx=36 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.004 22930 25490 I ps2x    : [gs:gif] idx=37 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.005 22930 25490 I ps2x    : [gs:gif] idx=38 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.005 22930 25490 I ps2x    : [gs:gif] idx=39 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.005 22930 25490 I ps2x    : [gs:gif] idx=40 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.005 22930 25490 I ps2x    : [gs:gif] idx=41 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.005 22930 25490 I ps2x    : [gs:gif] idx=42 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.005 22930 25490 I ps2x    : [gs:gif] idx=43 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.005 22930 25490 I ps2x    : [gs:gif] idx=44 size=1296 nloop=8 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.006 22930 25490 I ps2x    : [gs:gif] idx=45 size=976 nloop=6 flg=0 nreg=10 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.006 22930 25490 I ps2x    : [gs:gif] idx=46 size=48 nloop=2 flg=0 nreg=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.006 22930 25490 I ps2x    : [gs:texa] idx=2 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.017 22930 25490 I ps2x    : [gs:prim] idx=0 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(0,0) uv0=(0,0) stq0=(0,0,1) v1=(63.5,32) uv1=(64,32) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.017 22930 25490 I ps2x    : [gs:prim] idx=1 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(0,32) uv0=(0,32) stq0=(0,0,1) v1=(63.5,64) uv1=(64,64) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.017 22930 25490 I ps2x    : [gs:prim] idx=2 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(0,64) uv0=(0,64) stq0=(0,0,1) v1=(63.5,96) uv1=(64,96) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.017 22930 25490 I ps2x    : [gs:prim] idx=3 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(0,96) uv0=(0,96) stq0=(0,0,1) v1=(63.5,128) uv1=(64,128) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.017 22930 25490 I ps2x    : [gs:prim] idx=4 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(0,384) uv0=(0,128) stq0=(0,0,1) v1=(63.5,416) uv1=(64,416) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.017 22930 25490 I ps2x    : [gs:prim] idx=5 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=([gs:gif] idx=47 size=48 nloop=2 flg=0 nreg=1 ctx0fbp=280 ctx1fbp=0
+12-11 11:41:52.017 22930 25490 I ps2x    : 0,416) uv0=(0,416) stq0=(0,0,1) v1=(63.5,448) uv1=(64,448) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.018 22930 25490 I ps2x    : [gs:prim] idx=6 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(0,192) uv0=(0,192) stq0=(0,0,1) v1=(63.5,224) uv1=(64,224) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.018 22930 25490 I ps2x    : [gs:prim] idx=7 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(0,224) uv0=(0,224) stq0=(0,0,1) v1=(63.5,256) uv1=(64,256) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.018 22930 25490 I ps2x    : [gs:prim] idx=8 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(0,256) uv0=(0,256) stq0=(0,0,1) v1=(63.5,288) uv1=(64,288) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.018 22930 25490 I ps2x    : [gs:prim] idx=9 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(0,288) uv0=(0,288) stq0=(0,0,1) v1=(63.5,320) uv1=(64,320) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.019 22930 25490 I ps2x    : [gs:prim] idx=10 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(0,320) uv0=(0,320) stq0=(0,0,1) v1=(63.5,352) uv1=(64,352) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.019 22930 25490 I ps2x    : [gs:prim] idx=11 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(0,352) uv0=(0,352) stq0=(0,0,1) v1=(63.5,384) uv1=(64,384) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.019 22930 25490 I ps2x    : [gs:prim] idx=12 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(0,384) uv0=(0,384) stq0=(0,0,1) v1=(63.5,416) uv1=(64,416) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.019 22930 25490 I ps2x    : [gs:prim] idx=13 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(0,416) uv0=(0,416) stq0=(0,0,1) v1=(63.5,448) uv1=(64,448) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.020 22930 25490 I ps2x    : [gs:prim] idx=14 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(64,0) uv0=(64,0) stq0=(0,0,1) v1=(127.5,31.9375) uv1=(128,32) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.020 22930 25490 I ps2x    : [gs:prim] idx=15 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(64,31.9375) uv0=(64,32) stq0=(0,0,1) v1=(127.5,63.9375) uv1=(128,64) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.020 22930 25490 I ps2x    : [gs:prim] idx=16 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(64,63.9375) uv0=(64,64) stq0=(0,0,1) v1=(127.5,95.9375) uv1=(128,96) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.021 22930 25490 I ps2x    : [gs:texa] idx=3 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.024 22930 25490 I ps2x    : [gs:prim] idx=17 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(64,95.9375) uv0=(64,96) stq0=(0,0,1) v1=(127.5,127.938) uv1=(128,128) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.024 22930 25490 I ps2x    : [gs:prim] idx=18 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(64,383.938) uv0=(64,128) stq0=(0,0,1) v1=(127.5,415.938) uv1=(128,416) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.025 22930 25490 I ps2x    : [gs:prim] idx=19 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(64,415.938) uv0=(64,416) stq0=(0,0,1) v1=(127.5,447.938) uv1=(128,448) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.025 22930 25490 I ps2x    : [gs:prim] idx=20 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(64,191.938) uv0=(64,192) stq0=(0,0,1) v1=(127.5,223.938) uv1=(128,224) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.025 22930 25490 I ps2x    : [gs:prim] idx=21 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(64,223.938) uv0=(64,224) stq0=(0,0,1) v1=(127.5,255.938) uv1=(128,256) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.025 22930 25490 I ps2x    : [gs:prim] idx=22 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(64,255.938) uv0=(64,256) stq0=(0,0,1) v1=(127.5,287.938) uv1=(128,288) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.025 22930 25490 I ps2x    : [gs:prim] idx=23 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(64,287.938) uv0=(64,288) stq0=(0,0,1) v1=(127.5,319.938) uv1=(128,320) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.025 22930 25490 I ps2x    : [gs:prim] idx=24 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(64,319.938) uv0=(64,320) stq0=(0,0,1) v1=(127.5,351.938) uv1=(128,352) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.025 22930 25490 I ps2x    : [gs:prim] idx=25 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(64,351.938) uv0=(64,352) stq0=(0,0,1) v1=(127.5,383.938) uv1=(128,384) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.025 22930 25490 I ps2x    : [gs:prim] idx=26 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(64,383.938) uv0=(64,384) stq0=(0,0,1) v1=(127.5,415.938) uv1=(128,416) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.026 22930 25490 I ps2x    : [gs:prim] idx=27 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(64,415.938) uv0=(64,416) stq0=(0,0,1) v1=(127.5,447.938) uv1=(128,448) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.026 22930 25490 I ps2x    : [gs:prim] idx=28 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(128,0) uv0=(128,0) stq0=(0,0,1) v1=(191.5,31.9375) uv1=(192,32) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.026 22930 25490 I ps2x    : [gs:prim] idx=29 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(128,31.9375) uv0=(128,32) stq0=(0,0,1) v1=(191.5,63.9375) uv1=(192,64) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.026 22930 25490 I ps2x    : [gs:prim] idx=30 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(128,63.9375) uv0=(128,64) stq0=(0,0,1) v1=(191.5,95.9375) uv1=(192,96) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.026 22930 25490 I ps2x    : [gs:prim] idx=31 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(128,95.9375) uv0=(128,96) stq0=(0,0,1) v1=(191.5,127.938) uv1=(192,128) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.027 22930 25490 I ps2x    : [gs:prim] idx=32 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(128,383.938) uv0=(128,128) stq0=(0,0,1) v1=(191.5,415.938) uv1=(192,416) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.027 22930 25490 I ps2x    : [gs:prim] idx=33 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(128,415.938) uv0=(128,416) stq0=(0,0,1) v1=(191.5,447.938) uv1=(192,448) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.027 22930 25490 I ps2x    : [gs:prim] idx=34 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(128,191.938) uv0=(128,192) stq0=(0,0,1) v1=(191.5,223.938) uv1=(192,224) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.027 22930 25490 I ps2x    : [gs:prim] idx=35 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(128,223.938) uv0=(128,224) stq0=(0,0,1) v1=(191.5,255.938) uv1=(192,256) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.027 22930 25490 I ps2x    : [gs:prim] idx=36 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(128,255.938) uv0=(128,256) stq0=(0,0,1) v1=(191.5,287.938) uv1=(192,288) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.028 22930 25490 I ps2x    : [gs:prim] idx=37 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(128,287.938) uv0=(128,288) stq0=(0,0,1) v1=(191.5,319.938) uv1=(192,320) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.028 22930 25490 I ps2x    : [gs:prim] idx=38 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(128,319.938) uv0=(128,320) stq0=(0,0,1) v1=(191.5,351.938) uv1=(192,352) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.028 22930 25490 I ps2x    : [gs:prim] idx=39 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(128,351.938) uv0=(128,352) stq0=(0,0,1) v1=(191.5,383.938) uv1=(192,384) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.029 22930 25490 I ps2x    : [gs:prim] idx=40 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(128,383.938) uv0=(128,384) stq0=(0,0,1) v1=(191.5,415.938) uv1=(192,416) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.029 22930 25490 I ps2x    : [gs:prim] idx=41 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(128,415.938) uv0=(128,416) stq0=(0,0,1) v1=(191.5,447.938) uv1=(192,448) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.029 22930 25490 I ps2x    : [gs:prim] idx=42 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(192,0) uv0=(192,0) stq0=(0,0,1) v1=(255.5,31.9375) uv1=(256,32) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.029 22930 25490 I ps2x    : [gs:prim] idx=43 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(192,31.9375) uv0=(192,32) stq0=(0,0,1) v1=(255.5,63.9375) uv1=(256,64) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.029 22930 25490 I ps2x    : [gs:prim] idx=44 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(192,63.9375) uv0=(192,64) stq0=(0,0,1) v1=(255.5,95.9375) uv1=(256,96) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.029 22930 25490 I ps2x    : [gs:prim] idx=45 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(192,95.9375) uv0=(192,96) stq0=(0,0,1) v1=(255.5,127.938) uv1=(256,128) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.030 22930 25490 I ps2x    : [gs:prim] idx=46 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(192,383.938) uv0=(192,128) stq0=(0,0,1) v1=(255.5,415.938) uv1=(256,416) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.030 22930 25490 I ps2x    : [gs:prim] idx=47 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(192,415.938) uv0=(192,416) stq0=(0,0,1) v1=(255.5,447.938) uv1=(256,448) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.030 22930 25490 I ps2x    : [gs:prim] idx=48 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(192,191.938) uv0=(192,192) stq0=(0,0,1) v1=(255.5,223.938) uv1=(256,224) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.030 22930 25490 I ps2x    : [gs:prim] idx=49 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(192,223.938) uv0=(192,224) stq0=(0,0,1) v1=(255.5,255.938) uv1=(256,256) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.030 22930 25490 I ps2x    : [gs:prim] idx=50 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(192,255.938) uv0=(192,256) stq0=(0,0,1) v1=(255.5,287.938) uv1=(256,288) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.031 22930 25490 I ps2x    : [gs:prim] idx=51 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(192,287.938) uv0=(192,288) stq0=(0,0,1) v1=(255.5,319.938) uv1=(256,320) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.031 22930 25490 I ps2x    : [gs:prim] idx=52 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(192,319.938) uv0=(192,320) stq0=(0,0,1) v1=(255.5,351.938) uv1=(256,352) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.031 22930 25490 I ps2x    : [gs:prim] idx=53 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(192,351.938) uv0=(192,352) stq0=(0,0,1) v1=(255.5,383.938) uv1=(256,384) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.031 22930 25490 I ps2x    : [gs:prim] idx=54 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(192,383.938) uv0=(192,384) stq0=(0,0,1) v1=(255.5,415.938) uv1=(256,416) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.031 22930 25490 I ps2x    : [gs:prim] idx=55 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(192,415.938) uv0=(192,416) stq0=(0,0,1) v1=(255.5,447.938) uv1=(256,448) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.032 22930 25490 I ps2x    : [gs:prim] idx=56 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(256,0) uv0=(256,0) stq0=(0,0,1) v1=(319.5,31.9375) uv1=(320,32) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.032 22930 25490 I ps2x    : [gs:prim] idx=57 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(256,31.9375) uv0=(256,32) stq0=(0,0,1) v1=(319.5,63.9375) uv1=(320,64) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.032 22930 25490 I ps2x    : [gs:prim] idx=58 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(256,63.9375) uv0=(256,64) stq0=(0,0,1) v1=(319.5,95.9375) uv1=(320,96) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.032 22930 25490 I ps2x    : [gs:prim] idx=59 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(256,95.9375) uv0=(256,96) stq0=(0,0,1) v1=(319.5,127.938) uv1=(320,128) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.033 22930 25490 I ps2x    : [gs:prim] idx=60 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(256,383.938) uv0=(256,128) stq0=(0,0,1) v1=(319.5,415.938) uv1=(320,416) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.033 22930 25490 I ps2x    : [gs:prim] idx=61 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(256,415.938) uv0=(256,416) stq0=(0,0,1) v1=(319.5,447.938) uv1=(320,448) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.033 22930 25490 I ps2x    : [gs:prim] idx=62 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(256,191.938) uv0=(256,192) stq0=(0,0,1) v1=(319.5,223.938) uv1=(320,224) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.033 22930 25490 I ps2x    : [gs:prim] idx=63 type=6 tme=1 abe=0 fst=1 ctxt=0 fbp=280 fbw=10 psm=0x1 tex0=(tbp0=0 tbw=10 psm=0x0 tw=10 th=9 tcc=0 tfx=0 cbp=0 cpsm=0x0 csm=0 csa=0) texclut=(cbw=0 cou=0 cov=0) ofx=0 ofy=0 scissor=(0,0)-(639,447) test=0x30000 alpha=0x44 v0=(256,223.938) uv0=(256,224) stq0=(0,0,1) v1=(319.5,255.938) uv1=(320,256) stq1=(0,0,1) v2=(0,0) uv2=(0,0) stq2=(0,0,1) rgba0=(128,128,128,64) rgba1=(128,128,128,64) rgba2=(0,0,0,0)
+12-11 11:41:52.036 22930 25490 I ps2x    : [gs:texa] idx=4 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.053 22930 25490 I ps2x    : [gs:texa] idx=5 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.070 22930 25490 I ps2x    : [gs:texa] idx=6 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.085 22930 25490 I ps2x    : [gs:texa] idx=7 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.103 22930 25490 I ps2x    : [gs:texa] idx=8 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.120 22930 25490 I ps2x    : [gs:texa] idx=9 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.137 22930 25490 I ps2x    : [gs:texa] idx=10 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.152 22930 25490 I ps2x    : [gs:texa] idx=11 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.170 22930 25490 I ps2x    : [gs:texa] idx=12 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.188 22930 25490 I ps2x    : [gs:texa] idx=13 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.204 22930 25490 I ps2x    : [gs:texa] idx=14 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.220 22930 25490 I ps2x    : [gs:texa] idx=15 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.237 22930 25490 I ps2x    : [gs:texa] idx=16 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.253 22930 25490 I ps2x    : [gs:texa] idx=17 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.269 22930 25490 I ps2x    : [gs:texa] idx=18 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.286 22930 25490 I ps2x    : [gs:texa] idx=19 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.304 22930 25490 I ps2x    : [gs:texa] idx=20 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.320 22930 25490 I ps2x    : [gs:texa] idx=21 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.336 22930 25490 I ps2x    : [gs:texa] idx=22 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:41:52.353 22930 25490 I ps2x    : [gs:texa] idx=23 value=0x8000000080 ta0=0x80 aem=0 ta1=0x80
+12-11 11:42:00.400 22930 25490 I ps2x    : [IOP/RPC trace:unhandled] sid=0x1470003 rpc=0x4 pc=0x1db578 ra=0x1db578 send=0x446040/16 recv=0x3efff80/32 sendBytes=[00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00] loadedModules=[atfile0:modules/nulib/nusndstr.irx; atfile0:modules/nulib/nusound.irx; atfile0:modules/sce/modsein.irx; atfile0:modules/sce/modhsyn.irx; atfile0:modules/sce/libsd.irx; atfile0:modules/nulib/nufile.irx]
+12-11 11:42:00.890 22930 25490 I ps2x    : [ps2xIOP] [AK open] atfile5:/00/03/22 ok
+12-11 11:42:35.395 22930 25490 I ps2x    : [run:tick] tick=240 pc=0x1911f8 ra=0x0 sp=0x3ff7ff0 gp=0x381b70 dispfb1=0x9518 display1=0x37f9ff0183227c activeThreads=6 dma=1829 gif=32 gsw=0 vif=0

@@ -1,0 +1,4 @@
+--------- beginning of main
+12-11 10:46:49.330 12172 15810 I ps2x    : [run:tick] tick=960 pc=0x20a468 ra=0x1c6044 sp=0x3effec0 gp=0x381b70 dispfb1=0x9518 display1=0x37f9ff0183227c activeThreads=6 dma=921 gif=32 gsw=0 vif=0
+12-11 10:46:52.629 12172 15810 I ps2x    : [run:tick] tick=1080 pc=0x1911f8 ra=0x0 sp=0x3ff7ff0 gp=0x381b70 dispfb1=0x9518 display1=0x37f9ff0183227c activeThreads=6 dma=1046 gif=32 gsw=0 vif=0
+12-11 10:46:57.675 12172 15810 I ps2x    : [run:tick] tick=1200 pc=0x20a468 ra=0x1c6044 sp=0x3effec0 gp=0x381b70 dispfb1=0x9518 display1=0x37f9ff0183227c activeThreads=6 dma=1231 gif=32 gsw=0 vif=0

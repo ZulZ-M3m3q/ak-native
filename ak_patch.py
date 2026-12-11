@@ -420,3 +420,85 @@ STATE = R + "src/lib/Kernel/Syscalls/Helpers/State.h"
 for name, low in (("kRpcPacketPoolBase", "00"), ("kRpcServerPoolBase", "10"),
                   ("kTlsPoolBase", "20"), ("kBootModePoolBase", "30")):
     edit(STATE, "%s = 0x01F%s000;" % (name, low), "%s = 0x03F%s000;" % (name, low))
+
+# 12. IOP modules could not open files at all (ioman open/close/read/lseek were missing)
+EMU = "ps2xIOP/src/emulator/iop_emulator.cpp"
+edit(EMU,
+     "            if (iequals(call.library, \"ioman\") && ioman.dispatchImport(call.ordinal, cpu, *this))\n",
+     """            if (iequals(call.library, "ioman") && call.ordinal >= 4u && call.ordinal <= 8u && call.ordinal != 7u)
+            {
+                const uint32_t a0 = cpu.gpr[4];
+                const uint32_t a1 = cpu.gpr[5];
+                const uint32_t a2 = cpu.gpr[6];
+                int64_t result = -9; // EBADF
+                const auto file = openFiles.find(a0);
+                if (call.ordinal == 4u) // open
+                {
+                    const std::string path = memory.readString(a0, 256u);
+                    const std::string translated = host.translateGuestPath(path);
+                    const uint64_t handle = host.openHostFile(translated.empty() ? std::string_view(path) : std::string_view(translated));
+                    result = -2; // ENOENT
+                    if (handle != 0u)
+                    {
+                        result = nextFileDescriptor++;
+                        openFiles[static_cast<uint32_t>(result)] = {handle, 0u};
+                    }
+                    if (fileLogCount++ < 200u)
+                        host.log(LogLevel::Info, std::string("[AK open] ") + path + (handle != 0u ? " ok" : " NOT FOUND"));
+                }
+                else if (file == openFiles.end())
+                {
+                }
+                else if (call.ordinal == 5u) // close
+                {
+                    host.closeHostFile(file->second.first);
+                    openFiles.erase(file);
+                    result = 0;
+                }
+                else if (call.ordinal == 6u) // read
+                {
+                    std::vector<uint8_t> bytes(std::min<uint32_t>(a2, 0x200000u));
+                    size_t got = 0u;
+                    result = -5; // EIO
+                    uint64_t size = 0u;
+                    if (host.hostFileSize(file->second.first, size))
+                    {
+                        const uint64_t left = file->second.second < size ? size - file->second.second : 0u;
+                        bytes.resize(static_cast<size_t>(std::min<uint64_t>(bytes.size(), left)));
+                        if (bytes.empty())
+                            result = 0;
+                        else if (host.readHostFile(file->second.first, file->second.second, bytes.data(), bytes.size(), got) &&
+                                 memory.writeRam(a1, bytes.data(), got))
+                        {
+                            file->second.second += got;
+                            result = static_cast<int64_t>(got);
+                        }
+                    }
+                }
+                else // lseek(fd, offset, whence)
+                {
+                    uint64_t size = 0u;
+                    (void)host.hostFileSize(file->second.first, size);
+                    const int64_t base = a2 == 1u ? static_cast<int64_t>(file->second.second)
+                                         : a2 == 2u ? static_cast<int64_t>(size)
+                                                    : 0;
+                    const int64_t target = base + static_cast<int32_t>(a1);
+                    result = -22; // EINVAL
+                    if (target >= 0)
+                    {
+                        file->second.second = static_cast<uint64_t>(target);
+                        result = target;
+                    }
+                }
+                cpu.gpr[2] = static_cast<uint32_t>(result);
+                return ImportDisposition::Handled;
+            }
+            if (iequals(call.library, "ioman") && ioman.dispatchImport(call.ordinal, cpu, *this))
+""")
+edit(EMU,
+     "        IopIoman ioman;\n",
+     "        IopIoman ioman;\n"
+     "        std::map<uint32_t, std::pair<uint64_t, uint64_t>> openFiles; // fd -> host handle, position\n"
+     "        uint32_t nextFileDescriptor = 3u;\n"
+     "        uint32_t fileLogCount = 0u;\n")
+

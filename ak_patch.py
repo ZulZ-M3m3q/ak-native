@@ -504,3 +504,32 @@ edit(EMU,
      "        uint32_t nextFileDescriptor = 3u;\n"
      "        uint32_t fileLogCount = 0u;\n")
 
+# 13. diagnostics: what nuFile reads, and what it tries to tell the game afterwards
+edit(EMU,
+     "                cpu.gpr[2] = static_cast<uint32_t>(result);\n                return ImportDisposition::Handled;\n",
+     """                if (call.ordinal != 4u && fileLogCount++ < 200u)
+                    host.log(LogLevel::Info, "[AK file] op=" + std::to_string(call.ordinal) + " fd=" + std::to_string(a0) +
+                                                 " arg=" + std::to_string(a1) + " size=" + std::to_string(a2) +
+                                                 " result=" + std::to_string(result));
+                cpu.gpr[2] = static_cast<uint32_t>(result);
+                return ImportDisposition::Handled;
+""")
+edit("ps2xIOP/src/emulator/services/iop_rpc.cpp",
+     "        case 14: // InitRpc (15 is handled below)\n        case 16:\n",
+     """        case 16: // sceSifCallRpc from the IOP to the game: not delivered yet, only logged
+        {
+            static uint32_t logged = 0u;
+            if (logged++ < 100u)
+            {
+                const uint32_t sp = cpu.gpr[29];
+                m_host.log(LogLevel::Info, "[AK iop->ee] fno=" + std::to_string(cpu.gpr[5]) +
+                                               " mode=" + std::to_string(cpu.gpr[6]) +
+                                               " ssize=" + std::to_string(m_memory.read32(sp + 16u)) +
+                                               " rsize=" + std::to_string(m_memory.read32(sp + 24u)));
+            }
+            setV0(0);
+            return true;
+        }
+        case 14: // InitRpc (15 is handled below)
+""")
+
